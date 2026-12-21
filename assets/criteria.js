@@ -28,7 +28,7 @@ const CRITERIA = {
   // sane price, so those now carry the weight instead.
   safety: [
     { id: 'carplay', label: 'Apple CarPlay', weight: 4,
-      retrofit: { cost: 450, note: 'Mazda sells an official 2016-2018 CX-5 retrofit, ~$400-500 installed. Aftermarket head units are similar money on most cars.' } },
+      retrofit: { cost: 450, note: 'Aftermarket head units with CarPlay are ~$400-500 installed on most cars. Not possible on a Tesla.' } },
     { id: 'acc',  label: 'Adaptive cruise control',     weight: 7 },
     { id: 'bsm',  label: 'Blind-spot monitoring',       weight: 6 },
     { id: 'aeb',  label: 'Automatic emergency braking', weight: 6 },

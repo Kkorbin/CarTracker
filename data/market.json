@@ -1,6 +1,227 @@
 {
  "collected": "2026-12-20",
  "source": "cars.com, Arizona search results",
- "note": "EV search started 2026-12-20. No price points yet.",
- "points": []
+ "note": "EV search 2026-12-20: cars.com, 75 mi of Mesa, max $25k / 60k mi. One point per tracked listing.",
+ "points": [
+  {
+   "year": 2018,
+   "make": "FIAT",
+   "model": "500e",
+   "trim": "",
+   "price": 8892,
+   "miles": 35535,
+   "source": "cars.com",
+   "location": "Avondale, AZ"
+  },
+  {
+   "year": 2014,
+   "make": "BMW",
+   "model": "i3",
+   "trim": "Base",
+   "price": 8999,
+   "miles": 38120,
+   "source": "cars.com",
+   "location": "Scottsdale, AZ"
+  },
+  {
+   "year": 2020,
+   "make": "Hyundai",
+   "model": "Ioniq Electric",
+   "trim": "Limited",
+   "price": 12590,
+   "miles": 42578,
+   "source": "cars.com",
+   "location": "Mesa, AZ"
+  },
+  {
+   "year": 2016,
+   "make": "Ford",
+   "model": "Focus Electric",
+   "trim": "",
+   "price": 12599,
+   "miles": 10142,
+   "source": "cars.com",
+   "location": "Gilbert, AZ"
+  },
+  {
+   "year": 2019,
+   "make": "Nissan",
+   "model": "Leaf",
+   "trim": "SL Plus",
+   "price": 12976,
+   "miles": 55893,
+   "source": "cars.com",
+   "location": "Tempe, AZ"
+  },
+  {
+   "year": 2022,
+   "make": "Nissan",
+   "model": "Leaf",
+   "trim": "S",
+   "price": 13083,
+   "miles": 20278,
+   "source": "cars.com",
+   "location": "Avondale, AZ"
+  },
+  {
+   "year": 2021,
+   "make": "MINI",
+   "model": "Cooper SE",
+   "trim": "Hardtop",
+   "price": 13500,
+   "miles": 35781,
+   "source": "cars.com",
+   "location": "Phoenix, AZ"
+  },
+  {
+   "year": 2025,
+   "make": "Nissan",
+   "model": "Leaf",
+   "trim": "S",
+   "price": 14036,
+   "miles": 13042,
+   "source": "cars.com",
+   "location": "Avondale, AZ"
+  },
+  {
+   "year": 2022,
+   "make": "Mazda",
+   "model": "MX-30",
+   "trim": "Premium Plus",
+   "price": 15699,
+   "miles": 27539,
+   "source": "cars.com",
+   "location": "Scottsdale, AZ"
+  },
+  {
+   "year": 2019,
+   "make": "Chevrolet",
+   "model": "Bolt EV",
+   "trim": "Premier",
+   "price": 16538,
+   "miles": 42720,
+   "source": "cars.com",
+   "location": "Gilbert, AZ"
+  },
+  {
+   "year": 2019,
+   "make": "Audi",
+   "model": "e-tron",
+   "trim": "Premium Plus",
+   "price": 16576,
+   "miles": 58851,
+   "source": "cars.com",
+   "location": "Tempe, AZ"
+  },
+  {
+   "year": 2022,
+   "make": "Volkswagen",
+   "model": "ID.4",
+   "trim": "Pro",
+   "price": 16672,
+   "miles": 33019,
+   "source": "cars.com",
+   "location": "Phoenix, AZ"
+  },
+  {
+   "year": 2023,
+   "make": "Kia",
+   "model": "Niro EV",
+   "trim": "Wind",
+   "price": 16995,
+   "miles": 29566,
+   "source": "cars.com",
+   "location": "Phoenix, AZ"
+  },
+  {
+   "year": 2022,
+   "make": "Polestar",
+   "model": "2",
+   "trim": "Long Range Dual Motor",
+   "price": 17000,
+   "miles": 30214,
+   "source": "cars.com",
+   "location": "Scottsdale, AZ"
+  },
+  {
+   "year": 2025,
+   "make": "Nissan",
+   "model": "Leaf",
+   "trim": "SV Plus",
+   "price": 17072,
+   "miles": 20259,
+   "source": "cars.com",
+   "location": "Phoenix, AZ"
+  },
+  {
+   "year": 2023,
+   "make": "Hyundai",
+   "model": "Kona Electric",
+   "trim": "SEL",
+   "price": 17090,
+   "miles": 36562,
+   "source": "cars.com",
+   "location": "Mesa, AZ"
+  },
+  {
+   "year": 2022,
+   "make": "Volkswagen",
+   "model": "ID.4",
+   "trim": "Pro",
+   "price": 17238,
+   "miles": 47699,
+   "source": "cars.com",
+   "location": "Scottsdale, AZ"
+  },
+  {
+   "year": 2023,
+   "make": "Nissan",
+   "model": "Leaf",
+   "trim": "SV Plus",
+   "price": 17253,
+   "miles": 28108,
+   "source": "cars.com",
+   "location": "Avondale, AZ"
+  },
+  {
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus",
+   "price": 17549,
+   "miles": 59139,
+   "source": "cars.com",
+   "location": "Phoenix, AZ"
+  },
+  {
+   "year": 2023,
+   "make": "Polestar",
+   "model": "2",
+   "trim": "Long Range Single Motor",
+   "price": 17574,
+   "miles": 42989,
+   "source": "cars.com",
+   "location": "Mesa, AZ"
+  },
+  {
+   "year": 2023,
+   "make": "Volkswagen",
+   "model": "ID.4",
+   "trim": "Pro",
+   "price": 18285,
+   "miles": 31350,
+   "source": "cars.com",
+   "location": "Scottsdale, AZ"
+  },
+  {
+   "year": 2024,
+   "make": "Nissan",
+   "model": "Ariya",
+   "trim": "Engage",
+   "price": 18572,
+   "miles": 30668,
+   "source": "cars.com",
+   "location": "Gilbert, AZ"
+  }
+ ]
 }

@@ -1,1 +1,838 @@
-[]
+[
+ {
+  "id": "313984c1-79f0-4e2d-ae4d-2314a1593db9",
+  "url": "https://www.cars.com/vehicledetail/9708dab7-f7b1-4f82-ad2d-c7712a7ad3ec/",
+  "vin": "",
+  "year": 2018,
+  "make": "FIAT",
+  "model": "500e",
+  "trim": "",
+  "price": 8892,
+  "miles": 35535,
+  "range": 84,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Avondale, AZ",
+  "dealer": "Avondale Nissan",
+  "status": "watching",
+  "checks": [],
+  "notes": "Cheapest EV found. City car only: 84 mi of range and almost no driver-assist features. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": false,
+   "acc": false,
+   "bsm": false,
+   "aeb": false,
+   "rcta": false,
+   "lane": false
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 8892
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "6702439e-833a-412c-a438-32a6d8da2766",
+  "url": "https://www.cars.com/vehicledetail/2ec73b22-ee65-45e3-a9da-850ed9ba4c71/",
+  "vin": "",
+  "year": 2014,
+  "make": "BMW",
+  "model": "i3",
+  "trim": "Base",
+  "price": 8999,
+  "miles": 38120,
+  "range": 81,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Scottsdale, AZ",
+  "dealer": "Certified Benz & Beemer",
+  "status": "watching",
+  "checks": [],
+  "notes": "Very short range (81 mi) and 12 years old. Commuter only. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": false,
+   "acc": false,
+   "bsm": false,
+   "aeb": false,
+   "rcta": false,
+   "lane": false
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 8999
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "5869b109-cad4-4f8d-ad23-d78327c28300",
+  "url": "https://www.cars.com/vehicledetail/642930bd-d142-4a76-8d17-14422c1c5d82/",
+  "vin": "",
+  "year": 2020,
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "trim": "Limited",
+  "price": 12590,
+  "miles": 42578,
+  "range": 170,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Mesa, AZ",
+  "dealer": "Ideal Cars Alma School",
+  "status": "watching",
+  "checks": [],
+  "notes": "Top trim with the full safety suite, in Mesa. 170 mi range is fine for daily driving, short for road trips. Liquid-cooled battery. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 12590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "5432f2ed-faec-4adf-9554-440cd745b2f9",
+  "url": "https://www.cars.com/vehicledetail/63210860-3a69-4d12-9b0a-078ebedebc51/",
+  "vin": "",
+  "year": 2016,
+  "make": "Ford",
+  "model": "Focus Electric",
+  "trim": "",
+  "price": 12599,
+  "miles": 10142,
+  "range": 76,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Gilbert, AZ",
+  "dealer": "CarMax Phoenix-Gilbert",
+  "status": "watching",
+  "checks": [],
+  "notes": "Very low miles but only 76 mi of range (2016 model year). CarMax: no-haggle, 30-day return. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": false,
+   "acc": false,
+   "bsm": false,
+   "aeb": false,
+   "rcta": false,
+   "lane": false
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 12599
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "5689d871-94ce-40a5-b074-30d9658ccb08",
+  "url": "https://www.cars.com/vehicledetail/2d788647-7f84-4414-b3d5-51d4bee87694/",
+  "vin": "",
+  "year": 2019,
+  "make": "Nissan",
+  "model": "Leaf",
+  "trim": "SL Plus",
+  "price": 12976,
+  "miles": 55893,
+  "range": 215,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Tempe, AZ",
+  "dealer": "LeSueur Car Company",
+  "status": "watching",
+  "checks": [],
+  "notes": "Cheap long-range Leaf, but 56k miles near the limit and an air-cooled battery in Phoenix: battery health report is a must. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 12976
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "dfa446ca-bf10-4513-a0d5-716ba817a5fc",
+  "url": "https://www.cars.com/vehicledetail/dd979b90-1809-4c0e-9146-1e8477bd8d3d/",
+  "vin": "",
+  "year": 2022,
+  "make": "Nissan",
+  "model": "Leaf",
+  "trim": "S",
+  "price": 13083,
+  "miles": 20278,
+  "range": 149,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Avondale, AZ",
+  "dealer": "Avondale Nissan",
+  "status": "watching",
+  "checks": [],
+  "notes": "Certified Pre-Owned. Short range (149 mi) and air-cooled battery; S trim has no adaptive cruise. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 13083
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "539d63de-fb5b-499a-9bb7-9030553305da",
+  "url": "https://www.cars.com/vehicledetail/03ebd7a8-6662-440f-bef0-9664e5699fbd/",
+  "vin": "",
+  "year": 2021,
+  "make": "MINI",
+  "model": "Cooper SE",
+  "trim": "Hardtop",
+  "price": 13500,
+  "miles": 35781,
+  "range": 110,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Phoenix, AZ",
+  "dealer": "Best Western Motors",
+  "status": "watching",
+  "checks": [],
+  "notes": "Listed as \"Cooper S\": confirm it is the electric Cooper SE. 110 mi range. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": false,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 13500
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "7fe18014-85ef-4bf0-8bf3-0d930a0b5673",
+  "url": "https://www.cars.com/vehicledetail/3c086da8-cbe7-41b8-9c2a-79dc27aea6da/",
+  "vin": "",
+  "year": 2025,
+  "make": "Nissan",
+  "model": "Leaf",
+  "trim": "S",
+  "price": 14036,
+  "miles": 13042,
+  "range": 149,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Avondale, AZ",
+  "dealer": "EchoPark Automotive Phoenix",
+  "status": "watching",
+  "checks": [],
+  "notes": "Nearly new, cheapest of about a dozen 2024-2025 Leaf S listings ($14k-17.5k). Short range, air-cooled battery, no adaptive cruise. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 14036
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "25205358-e61c-49a2-b459-82b3ae332fa2",
+  "url": "https://www.cars.com/vehicledetail/7774f9b6-ed75-473b-9c5e-d496eca9a85f/",
+  "vin": "",
+  "year": 2022,
+  "make": "Mazda",
+  "model": "MX-30",
+  "trim": "Premium Plus",
+  "price": 15699,
+  "miles": 27539,
+  "range": 100,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Scottsdale, AZ",
+  "dealer": "Courtesy Volvo Cars of Scottsdale",
+  "status": "watching",
+  "checks": [],
+  "notes": "Well equipped but only 100 mi of range. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 15699
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "6f89f0f3-57a8-4ae9-af67-704b0a5afa33",
+  "url": "https://www.cars.com/vehicledetail/75025110-18ef-4a9e-8ebd-3cdadfccf3ca/",
+  "vin": "",
+  "year": 2019,
+  "make": "Chevrolet",
+  "model": "Bolt EV",
+  "trim": "Premier",
+  "price": 16538,
+  "miles": 42720,
+  "range": 238,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Gilbert, AZ",
+  "dealer": "AutoNation Chevrolet Gilbert",
+  "status": "watching",
+  "checks": [],
+  "notes": "Good range. Confirm by VIN the battery recall replacement was done (new pack = fresh 8yr/100k battery warranty). Bolt never had adaptive cruise before 2022. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16538
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "afa5c20f-f80b-439d-b6b4-5bbcb31aaf61",
+  "url": "https://www.cars.com/vehicledetail/41292531-7591-460b-a9b1-fd6120784d9b/",
+  "vin": "",
+  "year": 2019,
+  "make": "Audi",
+  "model": "e-tron",
+  "trim": "Premium Plus",
+  "price": 16576,
+  "miles": 58851,
+  "range": 204,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Tempe, AZ",
+  "dealer": "LeSueur Car Company",
+  "status": "watching",
+  "checks": [],
+  "notes": "Luxury AWD SUV for the price, but 58.9k miles is right at the limit and Audi repairs are expensive. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16576
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "a4532d83-97a7-4d85-998f-71800ad240a3",
+  "url": "https://www.cars.com/vehicledetail/e84be94d-8829-4080-86c9-1049513b24d1/",
+  "vin": "",
+  "year": 2022,
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "trim": "Pro",
+  "price": 16672,
+  "miles": 33019,
+  "range": 275,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Phoenix, AZ",
+  "dealer": "Bill Luke Chrysler Jeep Dodge RAM",
+  "status": "watching",
+  "checks": [],
+  "notes": "Strong pick: compact SUV, 275 mi range, full IQ.DRIVE assist, sweet-spot miles. A twin is listed at the same dealer ($16,674, 29,774 mi). Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16672
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "03b27dd6-5ac3-4533-9269-0b3111532a87",
+  "url": "https://www.cars.com/vehicledetail/22408021-e6e6-402d-a5c8-dc37c41df14c/",
+  "vin": "",
+  "year": 2023,
+  "make": "Kia",
+  "model": "Niro EV",
+  "trim": "Wind",
+  "price": 16995,
+  "miles": 29566,
+  "range": 253,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Phoenix, AZ",
+  "dealer": "Diamondback Auto Group LLC",
+  "status": "watching",
+  "checks": [],
+  "notes": "Second-gen Niro EV, 253 mi range, sweet-spot miles. Small independent dealer: get the history report and an inspection. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16995
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "b7e63ae8-a1ea-42ac-952f-16a738c798bb",
+  "url": "https://www.cars.com/vehicledetail/c9a5c7e3-4c04-4fe8-ac8b-3df3ca6ec645/",
+  "vin": "",
+  "year": 2022,
+  "make": "Polestar",
+  "model": "2",
+  "trim": "Long Range Dual Motor",
+  "price": 17000,
+  "miles": 30214,
+  "range": 249,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Scottsdale, AZ",
+  "dealer": "Courtesy Volvo Cars of Scottsdale",
+  "status": "watching",
+  "checks": [],
+  "notes": "Quick AWD sedan, 249 mi range. Adaptive cruise may need the Pilot pack: check. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17000
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "62e124d3-f058-44ad-be36-3d0bf699da0c",
+  "url": "https://www.cars.com/vehicledetail/1bea74de-10aa-446d-841c-4b3b6556b509/",
+  "vin": "",
+  "year": 2025,
+  "make": "Nissan",
+  "model": "Leaf",
+  "trim": "SV Plus",
+  "price": 17072,
+  "miles": 20259,
+  "range": 212,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Phoenix, AZ",
+  "dealer": "Bill Luke Chrysler Jeep Dodge RAM",
+  "status": "watching",
+  "checks": [],
+  "notes": "Nearly new long-range Leaf with ProPilot. Air-cooled battery is the Phoenix concern. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17072
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "87a49b9d-73bb-40a2-b4a1-4b3839fa7dbd",
+  "url": "https://www.cars.com/vehicledetail/e81651ae-aae8-4371-a431-bf2536632c79/",
+  "vin": "",
+  "year": 2023,
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "trim": "SEL",
+  "price": 17090,
+  "miles": 36562,
+  "range": 258,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Mesa, AZ",
+  "dealer": "Ideal Cars Main St",
+  "status": "watching",
+  "checks": [],
+  "notes": "258 mi range, liquid-cooled, in Mesa. Small SUV. Adaptive cruise may be Limited-only: check. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17090
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "e864836c-2559-4a68-aa2a-3f59642e5f53",
+  "url": "https://www.cars.com/vehicledetail/24424ff8-a509-487b-bb3d-c0c7d6689810/",
+  "vin": "",
+  "year": 2022,
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "trim": "Pro",
+  "price": 17238,
+  "miles": 47699,
+  "range": 275,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Scottsdale, AZ",
+  "dealer": "Chapman Volkswagen",
+  "status": "watching",
+  "checks": [],
+  "notes": "Certified Pre-Owned (extra warranty), but higher miles than the Bill Luke ID.4s. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17238
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "8dbe8a61-f0fd-4a47-bbec-05bfb122b29a",
+  "url": "https://www.cars.com/vehicledetail/791898bf-bdb2-414f-97a2-0ddcd7933f38/",
+  "vin": "",
+  "year": 2023,
+  "make": "Nissan",
+  "model": "Leaf",
+  "trim": "SV Plus",
+  "price": 17253,
+  "miles": 28108,
+  "range": 212,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Avondale, AZ",
+  "dealer": "Avondale Nissan",
+  "status": "watching",
+  "checks": [],
+  "notes": "Certified Pre-Owned long-range Leaf. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17253
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "049c2717-20fc-4976-9b0b-ac374e6536fb",
+  "url": "https://www.cars.com/vehicledetail/834d3d3b-139e-49f5-9078-b0614911ed40/",
+  "vin": "",
+  "year": 2021,
+  "make": "Tesla",
+  "model": "Model 3",
+  "trim": "Standard Range Plus",
+  "price": 17549,
+  "miles": 59139,
+  "range": 263,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Phoenix, AZ",
+  "dealer": "Liberty Auto Group",
+  "status": "watching",
+  "checks": [],
+  "notes": "Cheapest Tesla, but 59.1k miles is right at the limit. No CarPlay (Tesla never offers it). Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": false,
+   "acc": true,
+   "bsm": false,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17549
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "41fe7bbb-988c-4bc3-b8d6-e8c32dc85e96",
+  "url": "https://www.cars.com/vehicledetail/a2feeeec-bcf6-4949-89cf-82cd31f85c9c/",
+  "vin": "",
+  "year": 2023,
+  "make": "Polestar",
+  "model": "2",
+  "trim": "Long Range Single Motor",
+  "price": 17574,
+  "miles": 42989,
+  "range": 270,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Mesa, AZ",
+  "dealer": "Larry H. Miller Nissan Mesa",
+  "status": "watching",
+  "checks": [],
+  "notes": "270 mi range, 2023 model, in Mesa. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17574
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "3841c7ea-6e69-4353-b917-555a83e374dc",
+  "url": "https://www.cars.com/vehicledetail/4195125e-5a5b-476c-9e8d-d9a10cba451e/",
+  "vin": "",
+  "year": 2023,
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "trim": "Pro",
+  "price": 18285,
+  "miles": 31350,
+  "range": 275,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Scottsdale, AZ",
+  "dealer": "Chapman Volkswagen",
+  "status": "watching",
+  "checks": [],
+  "notes": "Certified Pre-Owned 2023 ID.4, sweet-spot miles. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 18285
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ },
+ {
+  "id": "5ac458ff-7ca3-4ea8-b0e9-c32b530a8ad5",
+  "url": "https://www.cars.com/vehicledetail/fb117698-14fd-4134-94fd-e4e37a1edcec/",
+  "vin": "",
+  "year": 2024,
+  "make": "Nissan",
+  "model": "Ariya",
+  "trim": "Engage",
+  "price": 18572,
+  "miles": 30668,
+  "range": 216,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Gilbert, AZ",
+  "dealer": "Bill Luke Santan",
+  "status": "watching",
+  "checks": [],
+  "notes": "2024 SUV, liquid-cooled (unlike the Leaf). 216 mi range. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 18572
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer"
+ }
+]

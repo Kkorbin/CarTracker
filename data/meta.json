@@ -1,9 +1,9 @@
 {
   "lastChecked": "2026-12-20",
   "previousCheck": null,
-  "activeCount": 0,
-  "verifiedCount": 0,
+  "activeCount": 22,
+  "verifiedCount": 22,
   "unverifiedCount": 0,
-  "summary": "Switched to used EVs on 2026-12-20. The old compact-SUV listings were cleared (still in git history).",
+  "summary": "First EV sweep: 22 listings from cars.com (Phoenix metro). Duplicate Leafs trimmed to the cheapest.",
   "notes": "Any EV, used, Arizona dealers or delivered. Max $25,000 sticker, 25k-50k miles preferred, max 60k."
 }

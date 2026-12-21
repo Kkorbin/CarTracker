@@ -318,7 +318,7 @@ function renderCompare() {
     ['Mileage', v => `${Number(v.miles).toLocaleString()} mi`],
     ['Year', v => v.year],
     ['Trim', v => v.trim || '—'],
-    ['Drive', v => (v.drive === 'awd' ? 'AWD' : 'FWD')],
+    ['Drive', v => (v.drive || 'fwd').toUpperCase()],
     ['Title', v => v.title === 'clean' ? 'Clean' : v.title],
     ['Accidents', v => ({ none: 'None reported', minor: 'Reported (minor)', major: 'Major', unknown: 'Not stated' }[v.accidents] || v.accidents)],
     ['Tax rate', v => `${(outTheDoor(v).rate * 100).toFixed(1)}%`],
@@ -465,7 +465,7 @@ function render() {
 
     const bits = [
       `${Number(v.miles).toLocaleString()} mi`,
-      v.drive === 'awd' ? 'AWD' : 'FWD',
+      (v.drive || 'fwd').toUpperCase(),
       v.title === 'clean' ? 'Clean title' : `${v.title} title`,
       v.location || null,
       v.dealer || null,
