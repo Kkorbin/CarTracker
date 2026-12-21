@@ -644,5 +644,1253 @@
   ],
   "lastVerified": "2026-12-20",
   "sellerType": "dealer"
+ },
+ {
+  "id": "cd2060d9-bb25-49ed-ab20-b6a3b58d656f",
+  "url": "https://www.carvana.com/vehicle/4961997",
+  "vin": "KMHC75LJ9MU077146",
+  "year": 2021,
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "trim": "SE",
+  "price": 15990,
+  "miles": 49959,
+  "range": 170,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Short range for its price: 170 mi. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": false,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 15990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "0240285e-e216-42fb-82d8-1716be211436",
+  "url": "https://www.carvana.com/vehicle/4932523",
+  "vin": "1G1FW6S00H4189612",
+  "year": 2017,
+  "make": "Chevrolet",
+  "model": "Bolt EV",
+  "trim": "LT",
+  "price": 14590,
+  "miles": 56928,
+  "range": 238,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Cheapest real-range EV found. 2017-19 Bolts got a brand-new battery pack under GM's recall: confirm this one was done. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": false,
+   "aeb": false,
+   "rcta": false,
+   "lane": false
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 14590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "226fd585-abb0-4bd1-b4c4-1f3bd18335af",
+  "url": "https://www.carvana.com/vehicle/4883020",
+  "vin": "1G1FY6S01L4122696",
+  "year": 2020,
+  "make": "Chevrolet",
+  "model": "Bolt EV",
+  "trim": "LT",
+  "price": 15990,
+  "miles": 36553,
+  "range": 259,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Bolt battery recall: confirm the new pack was installed. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": false,
+   "aeb": false,
+   "rcta": false,
+   "lane": false
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 15990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "b8409358-4c9b-478b-b3fb-c69a70d2b0cf",
+  "url": "https://www.carvana.com/vehicle/4896225",
+  "vin": "KNDCE3LG6K5019022",
+  "year": 2019,
+  "make": "Kia",
+  "model": "Niro EV",
+  "trim": "EX Premium",
+  "price": 16590,
+  "miles": 52270,
+  "range": 239,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "1048d8b8-40c5-4ea3-ad96-25fd0b174524",
+  "url": "https://www.carvana.com/vehicle/4775585",
+  "vin": "KNDCE3LG2L5080837",
+  "year": 2020,
+  "make": "Kia",
+  "model": "Niro EV",
+  "trim": "EX Premium",
+  "price": 17590,
+  "miles": 49637,
+  "range": 239,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "13af951a-7003-4dba-a9ef-57cb07f7834f",
+  "url": "https://www.carvana.com/vehicle/4775279",
+  "vin": "WVGRMPE24MP031162",
+  "year": 2021,
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "trim": "Pro",
+  "price": 16990,
+  "miles": 58535,
+  "range": 260,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 16990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "75cc6b94-afab-43db-b22d-75cde26d2e1f",
+  "url": "https://www.carvana.com/vehicle/4793639",
+  "vin": "WVGDMPE26MP008055",
+  "year": 2021,
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "trim": "1st Edition",
+  "price": 17990,
+  "miles": 40814,
+  "range": 250,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "5e0efa07-51f8-4f2e-b575-de0b58739286",
+  "url": "https://www.carvana.com/vehicle/4874867",
+  "vin": "JN1AF0BA4PM406992",
+  "year": 2023,
+  "make": "Nissan",
+  "model": "ARIYA",
+  "trim": "Engage",
+  "price": 17590,
+  "miles": 42603,
+  "range": 216,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "162aa739-ef1f-4d6b-bdad-eb1fcea322b1",
+  "url": "https://www.carvana.com/vehicle/4992481",
+  "vin": "JN1AF0BA0PM407993",
+  "year": 2023,
+  "make": "Nissan",
+  "model": "ARIYA",
+  "trim": "Engage",
+  "price": 17990,
+  "miles": 45864,
+  "range": 216,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "5ca34529-7b6d-4b2b-9e22-61c037afddbb",
+  "url": "https://www.carvana.com/vehicle/4909020",
+  "vin": "KM8K23AG1MU122702",
+  "year": 2021,
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "trim": "SEL",
+  "price": 17990,
+  "miles": 44950,
+  "range": 258,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "dbfc7933-eee4-4ff7-8bfb-11d3a81db85e",
+  "url": "https://www.carvana.com/vehicle/4988237",
+  "vin": "LPSED3KA2ML010561",
+  "year": 2021,
+  "make": "Polestar",
+  "model": "2",
+  "trim": "Launch Edition",
+  "price": 19990,
+  "miles": 40266,
+  "range": 233,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "d39892c8-c34a-445e-a23c-91d873085c3b",
+  "url": "https://www.carvana.com/vehicle/4969549",
+  "vin": "LPSED3KA7ML018137",
+  "year": 2021,
+  "make": "Polestar",
+  "model": "2",
+  "trim": "Launch Edition",
+  "price": 17990,
+  "miles": 52408,
+  "range": 233,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 17990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "e1292128-361f-4222-9dfb-2462905f93ab",
+  "url": "https://www.carvana.com/vehicle/4857396",
+  "vin": "1G1FY6S05P4150121",
+  "year": 2023,
+  "make": "Chevrolet",
+  "model": "Bolt EUV",
+  "trim": "LT",
+  "price": 18990,
+  "miles": 32264,
+  "range": 247,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": false,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 18990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "94eba2b8-933a-4914-84b0-3a7a7b761e88",
+  "url": "https://www.carvana.com/vehicle/4974346",
+  "vin": "1G1FY6S00N4114964",
+  "year": 2022,
+  "make": "Chevrolet",
+  "model": "Bolt EUV",
+  "trim": "LT",
+  "price": 18590,
+  "miles": 43902,
+  "range": 247,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": false,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 18590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "990f4a56-f81b-4df8-9c08-fe5be85452c2",
+  "url": "https://www.carvana.com/vehicle/4851101",
+  "vin": "WA1LABGE3KB012278",
+  "year": 2019,
+  "make": "Audi",
+  "model": "e-tron",
+  "trim": "Premium Plus",
+  "price": 18590,
+  "miles": 57052,
+  "range": 204,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Luxury SUV, but only 204 mi of range. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 18590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "34f3f5c2-6e1c-4c81-999e-546c52f08eea",
+  "url": "https://www.carvana.com/vehicle/4937352",
+  "vin": "SADHB2S19L1F79798",
+  "year": 2020,
+  "make": "Jaguar",
+  "model": "I-PACE",
+  "trim": "EV400 S",
+  "price": 19590,
+  "miles": 43898,
+  "range": 234,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Jaguar I-PACE: weak reliability record and an LG battery recall; check the recall work. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": false,
+   "bsm": true,
+   "aeb": true,
+   "rcta": false,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "46de1ca1-478b-4dbe-a4ed-01567aaa292a",
+  "url": "https://www.carvana.com/vehicle/4819188",
+  "vin": "KNDC34LB9P5091937",
+  "year": 2023,
+  "make": "Kia",
+  "model": "EV6",
+  "trim": "Light",
+  "price": 19990,
+  "miles": 42509,
+  "range": 232,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Light = the smaller battery. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "7f74e601-6578-405b-89d0-6763fecbe003",
+  "url": "https://www.carvana.com/vehicle/4822744",
+  "vin": "JTMABABA4PA025174",
+  "year": 2023,
+  "make": "Subaru",
+  "model": "Solterra",
+  "trim": "Premium",
+  "price": 19590,
+  "miles": 42823,
+  "range": 228,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "9d270ac3-a876-4cf0-93d3-269c6b12923a",
+  "url": "https://www.carvana.com/vehicle/4933042",
+  "vin": "3GN7DLRP5RS254210",
+  "year": 2024,
+  "make": "Chevrolet",
+  "model": "Equinox EV",
+  "trim": "LT",
+  "price": 20990,
+  "miles": 26070,
+  "range": 319,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Most range in this price range: 319 mi. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 20990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "0f517656-4480-41a8-a957-f8768d79f450",
+  "url": "https://www.carvana.com/vehicle/4977965",
+  "vin": "3GN7DMRP9SS250172",
+  "year": 2025,
+  "make": "Chevrolet",
+  "model": "Equinox EV",
+  "trim": "LT 1",
+  "price": 19990,
+  "miles": 56297,
+  "range": 319,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "f2c6cdaa-eb9c-4236-84fa-ba8a6bf54be3",
+  "url": "https://www.carvana.com/vehicle/4978978",
+  "vin": "5YJ3E1EA9HF001442",
+  "year": 2017,
+  "make": "Tesla",
+  "model": "Model 3",
+  "trim": "Long Range",
+  "price": 19990,
+  "miles": 59939,
+  "range": 310,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Oldest Model 3 year (2017). From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": false,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 19990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "c5c4fc95-734e-4a2a-ab33-4edddd1fb5ee",
+  "url": "https://www.carvana.com/vehicle/4995981",
+  "vin": "5YJ3E1EA0KF309834",
+  "year": 2019,
+  "make": "Tesla",
+  "model": "Model 3",
+  "trim": "Standard Range Plus",
+  "price": 22990,
+  "miles": 55893,
+  "range": 240,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": false,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "e323b101-92a6-42f4-8af0-354bc3465306",
+  "url": "https://www.carvana.com/vehicle/4979256",
+  "vin": "JTMABACA5PA021911",
+  "year": 2023,
+  "make": "Toyota",
+  "model": "bZ4X",
+  "trim": "XLE",
+  "price": 20990,
+  "miles": 45467,
+  "range": 228,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 20990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "0f1c4caf-8bc3-47c7-9469-bf58e7b5984e",
+  "url": "https://www.carvana.com/vehicle/4973262",
+  "vin": "KM8KM4AEXNU113027",
+  "year": 2022,
+  "make": "Hyundai",
+  "model": "IONIQ 5",
+  "trim": "SE",
+  "price": 20590,
+  "miles": 47573,
+  "range": 303,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Ioniq 5 ICCU (charging unit) recall: check it was done. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 20590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "e6847879-9559-40ae-bee7-ba8f7199d357",
+  "url": "https://www.carvana.com/vehicle/4930131",
+  "vin": "YV4ED3UR0M2557275",
+  "year": 2021,
+  "make": "Volvo",
+  "model": "XC40 Recharge",
+  "trim": "base",
+  "price": 22590,
+  "miles": 36864,
+  "range": 208,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "11d67327-4617-471a-8e5d-6c9babc261eb",
+  "url": "https://www.carvana.com/vehicle/4987761",
+  "vin": "KMHM34AA8PA024098",
+  "year": 2023,
+  "make": "Hyundai",
+  "model": "IONIQ 6",
+  "trim": "SEL",
+  "price": 20990,
+  "miles": 46638,
+  "range": 305,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Ioniq 6 ICCU recall: check it was done. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 20990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "39dda2ee-afc8-4f81-8c58-5daab013e418",
+  "url": "https://www.carvana.com/vehicle/5001684",
+  "vin": "KMHM34AA4PA049130",
+  "year": 2023,
+  "make": "Hyundai",
+  "model": "IONIQ 6",
+  "trim": "SEL",
+  "price": 21990,
+  "miles": 34885,
+  "range": 305,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "Ioniq 6 ICCU recall: check it was done. From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 21990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "6861f33d-861c-4833-a455-701c960efcdc",
+  "url": "https://www.carvana.com/vehicle/4912242",
+  "vin": "WA1BCBFZ0PP017992",
+  "year": 2023,
+  "make": "Audi",
+  "model": "Q4 e-tron",
+  "trim": "40 Premium Plus",
+  "price": 22990,
+  "miles": 41159,
+  "range": 265,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "470aaab3-8e50-4efd-8928-ce10481e76b9",
+  "url": "https://www.carvana.com/vehicle/4864164",
+  "vin": "3GNKDBRJ4RS247765",
+  "year": 2024,
+  "make": "Chevrolet",
+  "model": "Blazer EV",
+  "trim": "LT",
+  "price": 22590,
+  "miles": 23717,
+  "range": 279,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "c134e312-cc41-407c-9270-40b81ed7f934",
+  "url": "https://www.carvana.com/vehicle/4922711",
+  "vin": "3GPKHURM7RS525589",
+  "year": 2024,
+  "make": "Honda",
+  "model": "Prologue",
+  "trim": "EX",
+  "price": 22590,
+  "miles": 23979,
+  "range": 296,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "fwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "57de9da9-ba5d-4f50-9e4a-628804814d13",
+  "url": "https://www.carvana.com/vehicle/4964670",
+  "vin": "3FMTK1RM6MMA61760",
+  "year": 2021,
+  "make": "Ford",
+  "model": "Mustang MACH-E",
+  "trim": "Select",
+  "price": 22990,
+  "miles": 42228,
+  "range": 230,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "rwd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 22990
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
+ },
+ {
+  "id": "9209d03b-9283-42f4-9a04-47a32195a0ca",
+  "url": "https://www.carvana.com/vehicle/5005715",
+  "vin": "YV4ED3GK6P2057267",
+  "year": 2023,
+  "make": "Volvo",
+  "model": "C40 Recharge",
+  "trim": "Core",
+  "price": 24590,
+  "miles": 40981,
+  "range": 226,
+  "fuel": "electric",
+  "title": "unknown",
+  "accidents": "unknown",
+  "drive": "awd",
+  "location": "Carvana (delivered)",
+  "dealer": "Carvana",
+  "status": "watching",
+  "checks": [],
+  "notes": "From the Carvana sweep 2026-12-20. Carvana showed free delivery for a Phoenix-area ZIP (confirm for 85206 at checkout); no-haggle price, 7-day return. Safety features are typical for this trim, not verified against the listing. Range is the EPA figure for this trim and drive (drive from the VIN).",
+  "features": {
+   "carplay": true,
+   "acc": true,
+   "bsm": true,
+   "aeb": true,
+   "rcta": true,
+   "lane": true
+  },
+  "added": "2026-12-20",
+  "history": [
+   {
+    "date": "2026-12-20",
+    "price": 24590
+   }
+  ],
+  "lastVerified": "2026-12-20",
+  "sellerType": "dealer",
+  "shipping": 0
  }
 ]

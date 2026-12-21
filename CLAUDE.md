@@ -7,6 +7,7 @@ https://kkorbin.github.io/CarTracker/ — always give the user that link after c
 - **Checks:** run `/check-cars`. It works in its own clean subagent, so it never carries this conversation.
 - **Python:** `py -3 <script>` runs natively on Windows. Node and Linux-only tools (LibreOffice) are in WSL.
 - **Sites:** cars.com works with WebFetch; Carvana, CarMax and Autotrader refuse it but load in the browser.
+- **Carvana:** in the browser, `carvana.com/cars/filters?cvnaid=<base64 of {"filters":{"fuelTypes":["Electric"],"price":{"max":25000},"mileage":{"max":60000}},"sortBy":"LowestPrice"}>` (padding stripped); add `&page=N` (24 per page). Each page's `application/ld+json` Vehicle blocks give price, exact miles, VIN and URL. Decode drive/trim from VINs with NHTSA vPIC `DecodeVINValuesBatch`.
 - **Publish:** `git push origin main` (SSH deploy key via the `github-cartracker` host alias).
 - **Features:** dealer feature lists often omit equipment the car has. Check the manufacturer's spec or the VIN before recording a feature as missing.
 - This repo is public: personal and financial details go in `NOTES.local.md` (gitignored), never in committed files.

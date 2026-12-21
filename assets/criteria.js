@@ -366,10 +366,11 @@ async function fetchRecalls(v) {
 // mileage and year — and it names how many cars are behind the number so you can
 // judge it, which a single KBB figure never tells you.
 function comparableRange(v, points) {
+  const lc = s => String(s || '').toLowerCase();  // Carvana writes ARIYA, cars.com Ariya
   if (!Array.isArray(points) || !points.length) return null;
 
   const pick = (milesWindow, yearWindow) => points.filter(p =>
-    p.make === v.make && p.model === v.model &&
+    lc(p.make) === lc(v.make) && lc(p.model) === lc(v.model) &&
     Math.abs(p.miles - v.miles) <= milesWindow &&
     Math.abs(p.year - v.year) <= yearWindow
   );
