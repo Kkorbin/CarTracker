@@ -1,6 +1,6 @@
 # Car Tracker
 
-A single-page app for tracking used compact SUV listings against a fixed set of buying
+A single-page app for tracking used EV listings against a fixed set of buying
 criteria, scoring each one, and watching prices move over time.
 
 Search criteria live in [CRITERIA.md](CRITERIA.md). The scoring rules that implement them

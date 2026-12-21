@@ -1,6 +1,6 @@
 # Car Tracker
 
-Static used-car tracker (no build step), published by GitHub Pages at
+Static used-EV tracker (switched from compact SUVs 2026-12-20; no build step), published by GitHub Pages at
 https://kkorbin.github.io/CarTracker/ — always give the user that link after changing listings.
 
 - `data/listings.json` listings · `data/meta.json` last-check status · `assets/criteria.js` scoring, Arizona tax and fees · `CRITERIA.md` buying criteria and budget
@@ -10,3 +10,4 @@ https://kkorbin.github.io/CarTracker/ — always give the user that link after c
 - **Publish:** `git push origin main` (SSH deploy key via the `github-cartracker` host alias).
 - **Features:** dealer feature lists often omit equipment the car has. Check the manufacturer's spec or the VIN before recording a feature as missing.
 - This repo is public: personal and financial details go in `NOTES.local.md` (gitignored), never in committed files.
+- **EVs:** record EPA range as `range` (miles) on each listing; it is scored. Any EV, max $25k sticker, max 60k miles.

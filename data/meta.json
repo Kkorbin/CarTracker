@@ -1,9 +1,9 @@
 {
-  "lastChecked": "2026-09-22",
-  "previousCheck": "2026-09-21",
-  "activeCount": 17,
-  "verifiedCount": 17,
+  "lastChecked": "2026-12-20",
+  "previousCheck": null,
+  "activeCount": 0,
+  "verifiedCount": 0,
   "unverifiedCount": 0,
-  "summary": "Arizona and delivered cars only now — 3 out-of-state listings removed. 17 live, all verified. 1 sold, 3 price changes.",
-  "notes": "Henderson NV listings dropped: a 600-mile round trip is not a car you can go and look at. Carvana stays because they deliver to the door."
+  "summary": "Switched to used EVs on 2026-12-20. The old compact-SUV listings were cleared (still in git history).",
+  "notes": "Any EV, used, Arizona dealers or delivered. Max $25,000 sticker, 25k-50k miles preferred, max 60k."
 }

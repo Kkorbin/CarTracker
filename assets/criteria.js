@@ -4,33 +4,21 @@ const CRITERIA = {
   currentYear: 2026,
   milesPerYear: 11000,
 
-  // Raised 2026-09-22, deliberately: the target is now about $24,000 sticker, which
-  // lands near $26,800 out the door. The previous bands ($19k target, $23k ceiling)
-  // were built for a $20k out-the-door goal, and once the budget moved they were
-  // penalising every newer car for a brief that no longer applied — a 2023 CX-5
-  // with 34k miles scored below a 2018 with 70k. Budget still applies to STICKER,
-  // because that is how listings are priced and searched; read OTD on every card.
-  price: { budgetLow: 18000, target: 24000, stretch: 25500, ceiling: 27000 },
-  miles: { idealLow: 45000, idealHigh: 60000, hardHigh: 100000 },
+  // Retargeted 2026-12-20 for the EV search: as cheap as possible, NOTHING over
+  // $25,000 sticker. Price is scored on a slope (cheaper always scores higher), not
+  // in bands. budgetLow = full marks; ceiling = hard limit (dealbreaker above it).
+  price: { budgetLow: 12000, target: 18000, stretch: 22000, ceiling: 25000 },
+  // 25k-50k miles is the sweet spot; 60k is a hard limit (dealbreaker above it).
+  miles: { idealLow: 25000, idealHigh: 50000, hardHigh: 60000 },
   year:  { preferredLow: 2021, preferredHigh: 2024 },
 
-  // Minimum acceptable trim per model. Matched case-insensitively as substrings.
-  trimFloor: {
-    'rav4':     ['xle', 'xse', 'limited', 'adventure', 'trd', 'platinum'],
-    'cr-v':     ['ex', 'ex-l', 'sport', 'touring'],
-    'crv':      ['ex', 'ex-l', 'sport', 'touring'],
-    'cx-5':     ['touring', 'preferred', 'grand touring', 'carbon', 'premium', 'signature'],
-    'cx5':      ['touring', 'preferred', 'grand touring', 'carbon', 'premium', 'signature'],
-    'forester': ['premium', 'limited', 'touring', 'sport', 'wilderness'],
+  // Minimum acceptable trim per model. Empty for the EV search: any trim is fine.
+  // Matched case-insensitively as substrings, e.g. 'ioniq 5': ['sel', 'limited'].
+  trimFloor: {},
 
-    // Added 2026-09-16. Base trims are excluded because they drop the safety kit:
-    // Tucson SE, Sportage LX, CX-30 base. Crosstrek base likewise.
-    'tucson':    ['sel', 'limited', 'ultimate', 'n line', 'xrt', 'value'],
-    'sportage':  ['s', 'ex', 'sx', 'x-line', 'x-pro', 'prestige'],
-    'crosstrek': ['premium', 'sport', 'limited', 'wilderness'],
-    'cx-30':     ['select', 'preferred', 'premium', 'carbon', 'turbo'],
-    'cx30':      ['select', 'preferred', 'premium', 'carbon', 'turbo'],
-  },
+  // EPA-rated range in miles (listing field `range`). Below `floor` is a real
+  // limitation for Phoenix summer driving with the A/C on.
+  range: { great: 250, good: 220, ok: 200, floor: 150 },
 
   // Reweighted 2026-09-19. The old table treated Apple CarPlay as essential and capped
   // any car without it at 75 — which buried 2018 cars that have the entire driver-assist
@@ -58,13 +46,16 @@ const CRITERIA = {
     { id: 'remotestart',  label: 'Remote start' },
   ],
 
-  weights: { safety: 30, price: 20, miles: 20, title: 15, trim: 10, year: 5 },
+  // EV weights 2026-12-20: price leads ("as low as possible"), range added, trim dropped.
+  weights: { safety: 20, price: 30, miles: 20, title: 15, range: 10, year: 5 },
 
   // Hard ceilings applied when a dealbreaker is present, so no amount of
   // equipment or low mileage can float a car you said you'd avoid.
   caps: {
     brandedTitle:     35,  // salvage / rebuilt / flood / other branded
     majorDamage:      45,  // major or structural damage
+    overBudget:       40,  // sticker above the $25,000 hard limit
+    overMiles:        40,  // over the 60,000-mile hard limit
     // The old missingEssential cap (75, for Apple CarPlay) is gone. A cap is for
     // things that cannot be undone — a branded title, structural damage. A missing
     // head unit is a $450 afternoon at a dealer, and capping for it was hiding
@@ -134,6 +125,11 @@ const CRITERIA = {
     'Check tire tread and date codes — four tires is ~$800',
     'Confirm the out-the-door number in writing before agreeing to anything',
     'Ask what add-ons are pre-installed and whether they can be removed',
+    'EV: get a battery health (state-of-health) report. A dealer scan or a third-party report like Recurrent is fine',
+    'EV: confirm how much battery warranty is left (most are 8 yr / 100k mi from the original sale) and that it transfers to you',
+    'EV: check the charge port, charging cable (mobile charger included?) and do a DC fast-charge session if you can',
+    'EV: no federal used-EV tax credit for purchases after Sept 30, 2025. Do not let a seller price one in',
+    'EV: Arizona\'s reduced alt-fuel registration tax ends at sale. Budget the normal VLT',
   ],
 };
 
@@ -417,13 +413,8 @@ function mfrRecallUrl(make) {
 // analysed, 2026). Overall average is 5.4%. This is the single most relevant
 // published statistic for a keep-until-it-dies plan — far more so than 3-year
 // dependability studies, which are dominated by infotainment complaints.
-const BRAND_250K = {
-  Toyota: 19.7, Lexus: 14.4, Honda: 13.3, Acura: 9.5, GMC: 5.8, Mazda: 5.3,
-  Lincoln: 4.7, Ram: 4.2, Ford: 4.1, Cadillac: 3.9, Chevrolet: 3.6, Nissan: 3.4,
-  Tesla: 3.3, Subaru: 2.8, 'Mercedes-Benz': 2.6, Volvo: 2.6, INFINITI: 2.5,
-  Dodge: 1.7, Volkswagen: 1.5, Jeep: 1.2, Kia: 0.8, Mitsubishi: 0.8, Hyundai: 0.8,
-  Chrysler: 0.7, BMW: 0.5, Audi: 0.5, 'Land Rover': 0.4, Buick: 0.4, Porsche: 0.3,
-};
+// Gas-engine 250k-mile data (iSeeCars) does not apply to EVs; emptied 2026-12-20.
+const BRAND_250K = {};
 const BRAND_250K_AVG = 5.4;
 
 /* ---------- powertrain longevity ---------- */
@@ -434,76 +425,39 @@ const BRAND_250K_AVG = 5.4;
 // Advisory only — deliberately not folded into the 0-100 score, because these are
 // properties of the engine family rather than of this particular car's history.
 const LONGEVITY = [
+  // EV edition, 2026-12-20. On an EV the battery is the life-limiting part, and
+  // Phoenix heat is the main thing that wears it. Cooling design matters most.
   {
-    match: v => v.make === 'Mazda',
+    match: v => v.make === 'Nissan' && /leaf/i.test(v.model || ''),
+    rank: 'caution',
+    text: 'The Leaf battery is air-cooled, with no active thermal management. Phoenix ' +
+          'summers degrade it noticeably faster than liquid-cooled packs. Check the ' +
+          'battery-health bars or a state-of-health report before anything else.',
+  },
+  {
+    match: v => v.make === 'Chevrolet' && /bolt/i.test(v.model || ''),
+    rank: 'ok',
+    text: 'Liquid-cooled. Every 2017-2022 Bolt was recalled for battery fire risk and most ' +
+          'got new modules or a new pack, with a fresh 8yr/100k battery warranty from the ' +
+          'replacement date. Confirm by VIN that the recall work was done.',
+  },
+  {
+    match: v => /ioniq|ev6|gv60/i.test(v.model || ''),
+    rank: 'ok',
+    text: 'Liquid-cooled E-GMP battery that handles heat well. Check by VIN that the ICCU ' +
+          '(charging control unit) recall was done; a failed ICCU stops 12V charging.',
+  },
+  {
+    match: v => v.make === 'Tesla',
     rank: 'strong',
-    text: 'The 2.5L Skyactiv-G is naturally aspirated and paired with a conventional ' +
-          'automatic — no turbo, no CVT. Commonly reaches 200,000–260,000 miles on ' +
-          'routine maintenance. Best long-life bet on this list.',
+    text: 'Liquid-cooled pack with a good real-world degradation record. Battery warranty ' +
+          'is 8 years and 100k-120k miles depending on model.',
   },
   {
-    match: v => v.make === 'Toyota',
-    rank: 'strong',
-    text: 'Naturally aspirated 2.5L with a conventional automatic, and the strongest ' +
-          'durability record in the segment. No known life-limiting defect.',
-  },
-  {
-    match: v => v.make === 'Hyundai' && v.year >= 2022,
+    match: v => true,
     rank: 'ok',
-    text: '2022+ uses the newer 2.5L, not the Theta II that caused the rod-bearing ' +
-          'failures. Conventional 8-speed automatic. Shorter track record than Toyota ' +
-          'or Mazda, but no known systemic failure.',
-  },
-  {
-    match: v => (v.make === 'Hyundai' || v.make === 'Kia') && v.year < 2022,
-    rank: 'caution',
-    text: 'Pre-2022 2.4L GDI is the Theta II family — rod-bearing failure, $5,000–$8,000 ' +
-          'to replace. A 15yr/150k transferable warranty extension applies; verify by VIN ' +
-          'that it is still in force before buying.',
-  },
-  {
-    match: v => v.make === 'Kia' && v.year >= 2022,
-    rank: 'ok',
-    text: '2022+ moved off the Theta II engine. Conventional automatic, no known ' +
-          'systemic failure, but a shorter record than Toyota or Mazda.',
-  },
-  {
-    match: v => v.make === 'Subaru',
-    rank: 'caution',
-    text: 'The boxer engine routinely reaches 300,000 miles — but the CVT is the ' +
-          'life-limiting part. Typical range is 120,000–200,000 miles, and replacement ' +
-          'runs $6,500–$10,000, which on a car this age ends it. Highway miles extend ' +
-          'it, stop-start city miles shorten it. Ask for CVT fluid service records.',
-  },
-  // The 1.5L turbo oil-dilution problem is a MODEL-YEAR question, not a model one.
-  // Corrected 2026-09-22: this used to put the same "life-limiting part" warning on
-  // every CR-V, which overstated it badly for 2019 onward.
-  {
-    match: v => v.make === 'Honda' && v.model === 'CR-V' && v.year <= 2018,
-    rank: 'caution',
-    text: '2017-2018 is the peak of the 1.5L turbo oil-dilution problem (fuel getting ' +
-          'into the oil on cold starts and short trips). Honda\'s fix was a product update - ' +
-          'new engine and transmission software so the engine warms faster, an oil change, ' +
-          'sometimes a new A/C control unit - pushed mainly in cold-weather states. Ask a ' +
-          'Honda dealer whether it was applied to this VIN. Phoenix heat is close to the ' +
-          'best-case climate for this engine, which helps a lot.',
-  },
-  {
-    match: v => v.make === 'Honda' && v.model === 'CR-V' && v.year >= 2019,
-    rank: 'ok',
-    text: 'From 2019 Honda built the oil-dilution fix in at the factory, and later years ' +
-          'kept refining it; complaints dropped sharply. The problem was a cold-climate, ' +
-          'short-trip one, and in Phoenix heat the engine reaches temperature in minutes. ' +
-          'Treat it as an ordinary small turbo: oil changes on schedule matter more than ' +
-          'on a non-turbo engine, and a dipstick check takes thirty seconds.',
-  },
-  {
-    match: v => v.make === 'Nissan' && v.model === 'Ariya',
-    rank: 'caution',
-    text: 'The battery sets a hard economic lifespan. Warranty is 8yr/100k; out of ' +
-          'warranty a replacement pack runs $12,000–$18,000, which will exceed the ' +
-          "car's value well before a gas equivalent would be worn out. A keep-forever " +
-          'plan means planning for the car to end at battery failure, not at 250k miles.',
+    text: 'The battery is the life-limiting part. Ask whether it is liquid-cooled (best for ' +
+          'Phoenix heat) and get a state-of-health report.',
   },
 ];
 
@@ -554,7 +508,7 @@ function scoreListing(v) {
   const caps = [];
   const W = CRITERIA.weights;
 
-  // --- Safety (30) ---
+  // --- Safety (20) ---
   let safetyPts = 0;
   const safetyMax = CRITERIA.safety.reduce((s, f) => s + f.weight, 0);
   for (const f of CRITERIA.safety) {
@@ -571,46 +525,36 @@ function scoreListing(v) {
   const safety = (safetyPts / safetyMax) * W.safety;
   parts.push({ label: 'Safety', got: safety, max: W.safety });
 
-  // --- Price (20) ---
+  // --- Price (30) --- cheaper always scores higher; over the ceiling is a dealbreaker
   const p = Number(v.price) || 0;
+  const P = CRITERIA.price;
   let priceScore;
-  if (p <= CRITERIA.price.target) priceScore = 1;
-  else if (p <= CRITERIA.price.stretch) priceScore = 0.75;
-  else if (p <= CRITERIA.price.ceiling) priceScore = 0.4;
-  else priceScore = 0.1;
-  if (p > CRITERIA.price.stretch) flags.push({ level: 'warn', text: `$${p.toLocaleString()} is over budget` });
+  if (p <= P.budgetLow) priceScore = 1;
+  else if (p <= P.ceiling) priceScore = 1 - 0.65 * (p - P.budgetLow) / (P.ceiling - P.budgetLow);
+  else priceScore = 0;
+  if (p > P.ceiling) {
+    flags.push({ level: 'bad', text: `$${p.toLocaleString()} is over the $${P.ceiling.toLocaleString()} limit` });
+    caps.push(CRITERIA.caps.overBudget);
+  } else if (p > P.stretch) flags.push({ level: 'warn', text: `$${p.toLocaleString()} is near the top of the budget` });
   const price = priceScore * W.price;
   parts.push({ label: 'Price', got: price, max: W.price });
 
-  // --- Mileage (20) ---
+  // --- Mileage (20) --- 25k-50k sweet spot; over 60k is a dealbreaker
   const m = Number(v.miles) || 0;
   const { band, ratio } = mileageBand(m, Number(v.year));
-  // Scored on absolute mileage first, because that is how the preference was stated:
-  // 45k-60k good, 80k-100k+ avoid. Judging by the 11k/yr age ratio alone punished a
-  // 2022 at 66k as harshly as a genuinely worn-out car, which is not the intent.
-  const inSweetSpot = m >= CRITERIA.miles.idealLow && m <= CRITERIA.miles.idealHigh;
+  const M = CRITERIA.miles;
+  const inSweetSpot = m >= M.idealLow && m <= M.idealHigh;
   let mileScore;
-  if (m <= CRITERIA.miles.idealLow)       mileScore = 1;
-  else if (m <= CRITERIA.miles.idealHigh) mileScore = 0.95;
-  else if (m <= 75000)                    mileScore = 0.70;
-  else if (m <= 90000)                    mileScore = 0.45;
-  else if (m <= CRITERIA.miles.hardHigh)  mileScore = 0.25;
-  else                                    mileScore = 0.10;
-
-  // The age ratio survives as a nudge only — enough to reward an older car carrying
-  // light miles, not enough to overturn the absolute judgment above.
-  if (ratio > 0 && ratio <= 0.70)      mileScore = Math.min(1, mileScore + 0.05);
-  else if (ratio >= 1.60)              mileScore = Math.max(0.10, mileScore - 0.05);
-  if (m > CRITERIA.miles.hardHigh) { mileScore = Math.min(mileScore, 0.15); flags.push({ level: 'bad', text: `${m.toLocaleString()} miles is very high` }); }
+  if (m < M.idealLow)        mileScore = 1;
+  else if (m <= M.idealHigh) mileScore = 0.95;
+  else if (m <= M.hardHigh)  mileScore = 0.6;
+  else                       mileScore = 0.1;
+  if (m > M.hardHigh) {
+    flags.push({ level: 'bad', text: `${m.toLocaleString()} miles is over the ${M.hardHigh.toLocaleString()} limit` });
+    caps.push(CRITERIA.caps.overMiles);
+  }
   const miles = mileScore * W.miles;
-  // Label the absolute band being scored, not the age ratio — showing "high" next to
-  // 14/20 just looks like a bug.
-  const mileLabel =
-    inSweetSpot        ? 'sweet spot' :
-    m <= CRITERIA.miles.idealLow ? 'low' :
-    m <= 75000         ? 'a bit high' :
-    m <= 90000         ? 'high' :
-    m <= CRITERIA.miles.hardHigh ? 'very high' : 'excessive';
+  const mileLabel = inSweetSpot ? 'sweet spot' : m < M.idealLow ? 'low' : m <= M.hardHigh ? 'a bit high' : 'over limit';
   parts.push({ label: `Mileage (${mileLabel})`, got: miles, max: W.miles });
 
   // --- Title & history (15) ---
@@ -630,12 +574,20 @@ function scoreListing(v) {
   const title = titleScore * W.title;
   parts.push({ label: 'Title & history', got: title, max: W.title });
 
-  // --- Trim (10) ---
+  // --- Range (10) --- EPA range in miles from the listing's `range` field
+  const R = CRITERIA.range;
+  const rng = Number(v.range) || 0;
+  let rangeScore;
+  if (!rng) { rangeScore = 0.5; flags.push({ level: 'warn', text: 'EPA range not recorded' }); }
+  else if (rng >= R.great) rangeScore = 1;
+  else if (rng >= R.good)  rangeScore = 0.8;
+  else if (rng >= R.ok)    rangeScore = 0.6;
+  else if (rng >= R.floor) rangeScore = 0.35;
+  else { rangeScore = 0.1; flags.push({ level: 'warn', text: `Only ${rng} mi of range` }); }
   const meets = trimMeetsFloor(v.model, v.trim);
-  let trimScore = meets === null ? 0.7 : (meets ? 1 : 0.25);
   if (meets === false) flags.push({ level: 'warn', text: `${v.trim || 'Trim'} is below your floor for ${v.model}` });
-  const trim = trimScore * W.trim;
-  parts.push({ label: 'Trim', got: trim, max: W.trim });
+  const rangePts = rangeScore * W.range;
+  parts.push({ label: rng ? `Range (${rng} mi)` : 'Range', got: rangePts, max: W.range });
 
   // --- Year (5) ---
   const y = Number(v.year) || 0;
@@ -653,7 +605,7 @@ function scoreListing(v) {
   const comfortCount = CRITERIA.comfort.filter(c => v.features && v.features[c.id]).length;
   bonus += Math.min(3, comfortCount * 0.5);
 
-  const base = safety + price + miles + title + trim + year;
+  const base = safety + price + miles + title + rangePts + year;
   let total = Math.max(0, Math.min(100, Math.round(base + bonus)));
 
   // A single dealbreaker holds the whole score down, no matter how good the rest is.
@@ -664,7 +616,7 @@ function scoreListing(v) {
   }
 
   // Value sanity check: unusually cheap for the spec is worth investigating.
-  if (p > 0 && p < 15000 && y >= 2021) {
+  if (p > 0 && p < 9000 && y >= 2021) {
     flags.push({ level: 'warn', text: 'Suspiciously cheap — check for salvage, rental, or hidden fees' });
   }
 
