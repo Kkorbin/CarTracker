@@ -152,82 +152,6 @@
   "sellerType": "dealer"
  },
  {
-  "id": "5689d871-94ce-40a5-b074-30d9658ccb08",
-  "url": "https://www.cars.com/vehicledetail/2d788647-7f84-4414-b3d5-51d4bee87694/",
-  "vin": "",
-  "year": 2019,
-  "make": "Nissan",
-  "model": "Leaf",
-  "trim": "SL Plus",
-  "price": 12976,
-  "miles": 55893,
-  "range": 215,
-  "fuel": "electric",
-  "title": "unknown",
-  "accidents": "unknown",
-  "drive": "fwd",
-  "location": "Tempe, AZ",
-  "dealer": "LeSueur Car Company",
-  "status": "watching",
-  "checks": [],
-  "notes": "Cheap long-range Leaf, but 56k miles near the limit and an air-cooled battery in Phoenix: battery health report is a must. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
-  "features": {
-   "carplay": true,
-   "acc": true,
-   "bsm": true,
-   "aeb": true,
-   "rcta": true,
-   "lane": true
-  },
-  "added": "2026-12-20",
-  "history": [
-   {
-    "date": "2026-12-20",
-    "price": 12976
-   }
-  ],
-  "lastVerified": "2026-12-20",
-  "sellerType": "dealer"
- },
- {
-  "id": "dfa446ca-bf10-4513-a0d5-716ba817a5fc",
-  "url": "https://www.cars.com/vehicledetail/dd979b90-1809-4c0e-9146-1e8477bd8d3d/",
-  "vin": "",
-  "year": 2022,
-  "make": "Nissan",
-  "model": "Leaf",
-  "trim": "S",
-  "price": 13083,
-  "miles": 20278,
-  "range": 149,
-  "fuel": "electric",
-  "title": "unknown",
-  "accidents": "unknown",
-  "drive": "fwd",
-  "location": "Avondale, AZ",
-  "dealer": "Avondale Nissan",
-  "status": "watching",
-  "checks": [],
-  "notes": "Certified Pre-Owned. Short range (149 mi) and air-cooled battery; S trim has no adaptive cruise. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
-  "features": {
-   "carplay": true,
-   "acc": false,
-   "bsm": true,
-   "aeb": true,
-   "rcta": true,
-   "lane": true
-  },
-  "added": "2026-12-20",
-  "history": [
-   {
-    "date": "2026-12-20",
-    "price": 13083
-   }
-  ],
-  "lastVerified": "2026-12-20",
-  "sellerType": "dealer"
- },
- {
   "id": "539d63de-fb5b-499a-9bb7-9030553305da",
   "url": "https://www.cars.com/vehicledetail/03ebd7a8-6662-440f-bef0-9664e5699fbd/",
   "vin": "",
@@ -260,44 +184,6 @@
    {
     "date": "2026-12-20",
     "price": 13500
-   }
-  ],
-  "lastVerified": "2026-12-20",
-  "sellerType": "dealer"
- },
- {
-  "id": "7fe18014-85ef-4bf0-8bf3-0d930a0b5673",
-  "url": "https://www.cars.com/vehicledetail/3c086da8-cbe7-41b8-9c2a-79dc27aea6da/",
-  "vin": "",
-  "year": 2025,
-  "make": "Nissan",
-  "model": "Leaf",
-  "trim": "S",
-  "price": 14036,
-  "miles": 13042,
-  "range": 149,
-  "fuel": "electric",
-  "title": "unknown",
-  "accidents": "unknown",
-  "drive": "fwd",
-  "location": "Avondale, AZ",
-  "dealer": "EchoPark Automotive Phoenix",
-  "status": "watching",
-  "checks": [],
-  "notes": "Nearly new, cheapest of about a dozen 2024-2025 Leaf S listings ($14k-17.5k). Short range, air-cooled battery, no adaptive cruise. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
-  "features": {
-   "carplay": true,
-   "acc": false,
-   "bsm": true,
-   "aeb": true,
-   "rcta": true,
-   "lane": true
-  },
-  "added": "2026-12-20",
-  "history": [
-   {
-    "date": "2026-12-20",
-    "price": 14036
    }
   ],
   "lastVerified": "2026-12-20",
@@ -532,44 +418,6 @@
   "sellerType": "dealer"
  },
  {
-  "id": "62e124d3-f058-44ad-be36-3d0bf699da0c",
-  "url": "https://www.cars.com/vehicledetail/1bea74de-10aa-446d-841c-4b3b6556b509/",
-  "vin": "",
-  "year": 2025,
-  "make": "Nissan",
-  "model": "Leaf",
-  "trim": "SV Plus",
-  "price": 17072,
-  "miles": 20259,
-  "range": 212,
-  "fuel": "electric",
-  "title": "unknown",
-  "accidents": "unknown",
-  "drive": "fwd",
-  "location": "Phoenix, AZ",
-  "dealer": "Bill Luke Chrysler Jeep Dodge RAM",
-  "status": "watching",
-  "checks": [],
-  "notes": "Nearly new long-range Leaf with ProPilot. Air-cooled battery is the Phoenix concern. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
-  "features": {
-   "carplay": true,
-   "acc": true,
-   "bsm": true,
-   "aeb": true,
-   "rcta": true,
-   "lane": true
-  },
-  "added": "2026-12-20",
-  "history": [
-   {
-    "date": "2026-12-20",
-    "price": 17072
-   }
-  ],
-  "lastVerified": "2026-12-20",
-  "sellerType": "dealer"
- },
- {
   "id": "87a49b9d-73bb-40a2-b4a1-4b3839fa7dbd",
   "url": "https://www.cars.com/vehicledetail/e81651ae-aae8-4371-a431-bf2536632c79/",
   "vin": "",
@@ -640,44 +488,6 @@
    {
     "date": "2026-12-20",
     "price": 17238
-   }
-  ],
-  "lastVerified": "2026-12-20",
-  "sellerType": "dealer"
- },
- {
-  "id": "8dbe8a61-f0fd-4a47-bbec-05bfb122b29a",
-  "url": "https://www.cars.com/vehicledetail/791898bf-bdb2-414f-97a2-0ddcd7933f38/",
-  "vin": "",
-  "year": 2023,
-  "make": "Nissan",
-  "model": "Leaf",
-  "trim": "SV Plus",
-  "price": 17253,
-  "miles": 28108,
-  "range": 212,
-  "fuel": "electric",
-  "title": "unknown",
-  "accidents": "unknown",
-  "drive": "fwd",
-  "location": "Avondale, AZ",
-  "dealer": "Avondale Nissan",
-  "status": "watching",
-  "checks": [],
-  "notes": "Certified Pre-Owned long-range Leaf. Safety features are the typical equipment for this trim, not yet checked against the listing. EPA range is the factory figure.",
-  "features": {
-   "carplay": true,
-   "acc": true,
-   "bsm": true,
-   "aeb": true,
-   "rcta": true,
-   "lane": true
-  },
-  "added": "2026-12-20",
-  "history": [
-   {
-    "date": "2026-12-20",
-    "price": 17253
    }
   ],
   "lastVerified": "2026-12-20",
