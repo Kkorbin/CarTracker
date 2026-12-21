@@ -1,9 +1,11 @@
 /* Car Tracker — no build step, no dependencies. */
 
-const STORE_KEY = 'car-tracker/listings/v1';
+// v2 = the EV search (2026-12-20). The v1 SUV-era storage is deleted on load.
+const STORE_KEY = 'car-tracker/listings/v2';
+try { ['car-tracker/listings/v1', 'car-tracker/checks/v1', 'car-tracker/models/v1'].forEach(k => localStorage.removeItem(k)); } catch {}
 const FIN_KEY = 'car-tracker/finance/v1';
-const DONE_KEY = 'car-tracker/checks/v1';
-const MODEL_KEY = 'car-tracker/models/v1';
+const DONE_KEY = 'car-tracker/checks/v2';
+const MODEL_KEY = 'car-tracker/models/v2';
 const $ = sel => document.querySelector(sel);
 
 let listings = [];
@@ -893,10 +895,18 @@ async function syncFromRepo({ quiet = false } = {}) {
       });
     }
 
+    // Listings that came from the repo but are no longer in it were removed on purpose
+    // (sold, excluded, or a new search). Drop them so old cars don't linger in this
+    // browser's storage. Cars the user added by hand (no 'repo' source) are kept.
+    const repoIds = new Set(repo.map(r => r.id));
+    const before = listings.length;
+    listings = listings.filter(v => v.source !== 'repo' || repoIds.has(v.id));
+    const removed = before - listings.length;
+
     save();
     render();
 
-    if (!quiet || added || priceChanged) {
+    if (!quiet || added || priceChanged || removed) {
       const bits = [];
       if (added) bits.push(`${added} new`);
       if (priceChanged) bits.push(`${priceChanged} price change${priceChanged > 1 ? 's' : ''}`);
