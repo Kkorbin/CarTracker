@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model Guide — Car Tracker</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <h1>Model Guide</h1>
+    <p class="tagline">Every EV on the list: years, trims, battery, charging, warranty, pros and cons &middot; <a href="index.html">&larr; back to listings</a></p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="panel">
+    <h2>How to read this</h2>
+    <ul class="guide">
+      <li><strong>Level 1</strong> = a regular 120V wall outlet with the cord that comes with the car. It puts about 1.2&nbsp;kW into the battery, so it's slow: a few miles of range per hour.</li>
+      <li><strong>Level 2</strong> = a 240V charger (like a dryer outlet), at home or in a parking garage. Times shown are empty&nbsp;&rarr;&nbsp;full at the fastest rate the car accepts. A charger on a 40-amp circuit gives 7.7&nbsp;kW, so cars rated above that charge a bit slower than shown.</li>
+      <li><strong>DC fast</strong> = highway fast chargers. Times are a typical 10%&nbsp;&rarr;&nbsp;80% stop. Most cars here can now also use Tesla Superchargers with an adapter.</li>
+      <li><strong>Warranty</strong> counts from the day the car was first sold new, not from when you buy it. Years shown for each car on your list are estimates from its model year &mdash; the dealer or a VIN check gives the exact date.</li>
+      <li>"What it has" is the standard equipment for that trim. Options vary, so check the window sticker or the listing before counting on a feature.</li>
+    </ul>
+  </section>
+
+  <nav class="chips" id="jump" aria-label="Jump to a model"></nav>
+
+  <div id="models"></div>
+
+</main>
+<script src="assets/models.js"></script>
+</body>
+</html>

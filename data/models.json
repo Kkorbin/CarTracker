@@ -1,0 +1,1793 @@
+[
+ {
+  "make": "FIAT",
+  "model": "500e",
+  "match": [
+   [
+    "FIAT",
+    "500e"
+   ]
+  ],
+  "body": "Tiny 2-door hatchback",
+  "summary": "Cheapest EV around. A city car only.",
+  "trims": [
+   {
+    "years": "2013–2019",
+    "trim": "(one trim)",
+    "drive": "fwd",
+    "range": "84–87",
+    "kwh": 21,
+    "obc": 6.6,
+    "dc": 0,
+    "dcMin": null,
+    "has": "Bluetooth, small screen. No CarPlay, no blind-spot, no emergency braking, no adaptive cruise."
+   }
+  ],
+  "cooling": "Liquid-cooled battery (good for Arizona heat).",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Cheapest EV on the list",
+   "Fun and easy to park",
+   "Liquid-cooled battery, which is rare at this price",
+   "Cheap to insure"
+  ],
+  "cons": [
+   "84 miles of range",
+   "No DC fast charging at all, so no road trips",
+   "Almost no safety tech",
+   "Tiny back seat and trunk",
+   "Only sold new in California and Oregon, so few Arizona dealers know it"
+  ],
+  "check": [
+   "Ask what range it shows on a full charge",
+   "Find out which local shop will service it"
+  ]
+ },
+ {
+  "make": "BMW",
+  "model": "i3",
+  "match": [
+   [
+    "BMW",
+    "i3"
+   ]
+  ],
+  "body": "Small 4-door hatchback (rear-hinged back doors)",
+  "summary": "Quirky, quick little city car. Early ones have very short range.",
+  "trims": [
+   {
+    "years": "2014–2016",
+    "trim": "60Ah battery",
+    "drive": "rwd",
+    "range": "81",
+    "kwh": 19,
+    "obc": 7.4,
+    "dc": 50,
+    "dcMin": 25,
+    "has": "Navigation, heated seats on most. DC fast charging was optional."
+   },
+   {
+    "years": "2017–2018",
+    "trim": "94Ah battery",
+    "drive": "rwd",
+    "range": "114",
+    "kwh": 27,
+    "obc": 7.4,
+    "dc": 50,
+    "dcMin": 30,
+    "has": "Same, bigger battery."
+   },
+   {
+    "years": "2019–2021",
+    "trim": "120Ah battery",
+    "drive": "rwd",
+    "range": "153",
+    "kwh": 37,
+    "obc": 7.4,
+    "dc": 50,
+    "dcMin": 40,
+    "has": "Same, biggest battery. CarPlay on later cars."
+   }
+  ],
+  "cooling": "Refrigerant-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Carbon-fiber body, very light and quick",
+   "Tiny turning circle",
+   "Nice, unusual interior"
+  ],
+  "cons": [
+   "2014–16 cars only go about 81 miles",
+   "Narrow special tires are pricey",
+   "BMW repair prices",
+   "Back doors only open after the front ones do"
+  ],
+  "check": [
+   "Make sure it is NOT a 'REx' (it has a small gas engine)",
+   "Look for the DC fast-charge port (two extra pins under the plug)",
+   "Which battery size it has (60, 94 or 120Ah)"
+  ]
+ },
+ {
+  "make": "Ford",
+  "model": "Focus Electric",
+  "match": [
+   [
+    "Ford",
+    "Focus Electric"
+   ],
+   [
+    "Ford",
+    "Focus"
+   ]
+  ],
+  "body": "Compact hatchback",
+  "summary": "A normal Focus hatchback with a small battery.",
+  "trims": [
+   {
+    "years": "2012–2016",
+    "trim": "(one trim)",
+    "drive": "fwd",
+    "range": "76",
+    "kwh": 19,
+    "obc": 6.6,
+    "dc": 0,
+    "dcMin": null,
+    "has": "Bluetooth, navigation, rear camera. No DC fast charging."
+   },
+   {
+    "years": "2017–2018",
+    "trim": "(one trim)",
+    "drive": "fwd",
+    "range": "115",
+    "kwh": 31,
+    "obc": 6.6,
+    "dc": 50,
+    "dcMin": 30,
+    "has": "DC fast charging standard, SYNC 3 screen."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Cheap",
+   "Drives like a normal car",
+   "Liquid-cooled battery"
+  ],
+  "cons": [
+   "76 miles on 2012–16 cars, with no fast charging",
+   "Battery takes up trunk space",
+   "Ford stopped making it in 2018"
+  ],
+  "check": [
+   "Model year: 2017+ has far more range and fast charging"
+  ]
+ },
+ {
+  "make": "Hyundai",
+  "model": "Ioniq Electric",
+  "match": [
+   [
+    "Hyundai",
+    "Ioniq Electric"
+   ]
+  ],
+  "body": "Compact hatchback",
+  "summary": "The most efficient EV ever sold. Short range.",
+  "trims": [
+   {
+    "years": "2017–2019",
+    "trim": "Base / Limited",
+    "drive": "fwd",
+    "range": "124",
+    "kwh": 28,
+    "obc": 6.6,
+    "dc": 70,
+    "dcMin": 25,
+    "has": "CarPlay. Limited adds leather, adaptive cruise, blind-spot."
+   },
+   {
+    "years": "2020–2021",
+    "trim": "SE",
+    "drive": "fwd",
+    "range": "170",
+    "kwh": 38,
+    "obc": 7.2,
+    "dc": 44,
+    "dcMin": 55,
+    "has": "CarPlay, emergency braking, lane keeping. No blind-spot or adaptive cruise."
+   },
+   {
+    "years": "2020–2021",
+    "trim": "Limited",
+    "drive": "fwd",
+    "range": "170",
+    "kwh": 38,
+    "obc": 7.2,
+    "dc": 44,
+    "dcMin": 55,
+    "has": "Adds adaptive cruise, blind-spot, leather, bigger screen."
+   }
+  ],
+  "cooling": "Battery cooling is simpler than most here (reported as air-cooled). Check battery health carefully in Arizona.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest of it transfers). Battery: lifetime for the first owner only; later owners get 10 yr / 100k mi."
+  },
+  "pros": [
+   "Very cheap to run (about 4+ mi per kWh)",
+   "Hyundai reliability",
+   "Practical hatchback"
+  ],
+  "cons": [
+   "124–170 miles of range",
+   "Slow fast charging on 2020–21",
+   "Hard to find, discontinued"
+  ],
+  "check": [
+   "Ask for a battery health report"
+  ]
+ },
+ {
+  "make": "MINI",
+  "model": "Cooper SE",
+  "match": [
+   [
+    "MINI",
+    "Cooper SE"
+   ],
+   [
+    "MINI",
+    "Hardtop 2 Door"
+   ]
+  ],
+  "body": "Small 2-door hatchback",
+  "summary": "Fun, well built, short range.",
+  "trims": [
+   {
+    "years": "2020–2024",
+    "trim": "Signature / Signature Plus / Iconic",
+    "drive": "fwd",
+    "range": "110–114",
+    "kwh": 29,
+    "obc": 7.4,
+    "dc": 50,
+    "dcMin": 30,
+    "has": "Wireless CarPlay, heated seats. Adaptive cruise only on the top trim."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Fun to drive",
+   "Nice interior, CarPlay",
+   "Liquid-cooled battery"
+  ],
+  "cons": [
+   "About 110 miles",
+   "Small back seat and trunk",
+   "BMW-group repair prices"
+  ],
+  "check": []
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Bolt EV",
+  "match": [
+   [
+    "Chevrolet",
+    "Bolt EV"
+   ]
+  ],
+  "body": "Small hatchback",
+  "summary": "Cheapest EV with real range. Most have a brand-new battery from GM's recall.",
+  "trims": [
+   {
+    "years": "2017–2019",
+    "trim": "LT",
+    "drive": "fwd",
+    "range": "238",
+    "kwh": 57,
+    "obc": 7.2,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "CarPlay, rear camera. Blind-spot and emergency braking were optional packages. DC fast charging was optional."
+   },
+   {
+    "years": "2017–2019",
+    "trim": "Premier",
+    "drive": "fwd",
+    "range": "238",
+    "kwh": 57,
+    "obc": 7.2,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "Adds leather, heated front/rear seats, blind-spot, 360 camera."
+   },
+   {
+    "years": "2020–2021",
+    "trim": "LT / Premier",
+    "drive": "fwd",
+    "range": "259",
+    "kwh": 63,
+    "obc": 7.2,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "Same as above, bigger battery."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "1LT / 2LT",
+    "drive": "fwd",
+    "range": "259",
+    "kwh": 63,
+    "obc": 11.5,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "Refresh: emergency braking and lane keeping standard, wireless CarPlay, comfier seats, faster home charging. 2LT adds leather, heated/vented seats."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi. Battery 8 yr / 100k mi; transfers. If GM replaced the pack in the recall, the new pack gets its own 8 yr / 100k mi from the date it was installed — often good into the 2030s.",
+   "recallPack": "If GM replaced the pack in the recall (done 2021–2023), the new pack has its own 8 yr / 100k mi from that date, so likely good into 2029–2031."
+  },
+  "pros": [
+   "Cheapest car with 238–259 miles",
+   "Recall gave most cars a new battery, often with a fresh warranty",
+   "CarPlay on every year",
+   "Cheap parts, any Chevy dealer"
+  ],
+  "cons": [
+   "Slow fast charging (about an hour for 10→80%)",
+   "Plain, cheap-feeling interior",
+   "2017–21 seats are uncomfortable for some"
+  ],
+  "check": [
+   "Ask for proof the battery was replaced in the recall, and the date",
+   "On 2017–21 cars, look for the DC fast-charge port (two extra pins under the plug)"
+  ]
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Bolt EUV",
+  "match": [
+   [
+    "Chevrolet",
+    "Bolt EUV"
+   ]
+  ],
+  "body": "Small SUV-shaped hatchback",
+  "summary": "A slightly longer Bolt with more back-seat room.",
+  "trims": [
+   {
+    "years": "2022–2023",
+    "trim": "LT",
+    "drive": "fwd",
+    "range": "247",
+    "kwh": 63,
+    "obc": 11.5,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "Wireless CarPlay, emergency braking, lane keeping. Adaptive cruise was optional."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Premier",
+    "drive": "fwd",
+    "range": "247",
+    "kwh": 63,
+    "obc": 11.5,
+    "dc": 55,
+    "dcMin": 60,
+    "has": "Adds leather, heated/vented seats, 360 camera. Super Cruise hands-free was optional."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi. Battery 8 yr / 100k mi; transfers. 2022 cars in the recall got a new pack with a fresh 8 yr / 100k mi.",
+   "recallPack": "If GM replaced the pack in the recall (done 2021–2023), the new pack has its own 8 yr / 100k mi from that date, so likely good into 2029–2031."
+  },
+  "pros": [
+   "More back-seat legroom than the Bolt EV",
+   "Wireless CarPlay",
+   "Cheap"
+  ],
+  "cons": [
+   "Slow fast charging",
+   "A bit less range than the Bolt EV"
+  ],
+  "check": [
+   "2022: ask whether the battery was replaced in the recall"
+  ]
+ },
+ {
+  "make": "Mazda",
+  "model": "MX-30",
+  "match": [
+   [
+    "Mazda",
+    "MX-30"
+   ]
+  ],
+  "body": "Small SUV (rear-hinged back doors)",
+  "summary": "Nice Mazda, but only 100 miles.",
+  "trims": [
+   {
+    "years": "2022–2023",
+    "trim": "Base / Premium Plus",
+    "drive": "fwd",
+    "range": "100",
+    "kwh": 30,
+    "obc": 6.6,
+    "dc": 50,
+    "dcMin": 35,
+    "has": "CarPlay, adaptive cruise, blind-spot, emergency braking."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Good safety tech and CarPlay",
+   "Mazda build quality"
+  ],
+  "cons": [
+   "Only 100 miles",
+   "Small back seat with awkward doors",
+   "Only sold new in California; discontinued"
+  ],
+  "check": []
+ },
+ {
+  "make": "Kia",
+  "model": "Niro EV",
+  "match": [
+   [
+    "Kia",
+    "Niro EV"
+   ]
+  ],
+  "body": "Small SUV / tall hatchback",
+  "summary": "Practical, lots of safety tech, 239–253 miles.",
+  "trims": [
+   {
+    "years": "2019–2022",
+    "trim": "EX",
+    "drive": "fwd",
+    "range": "239",
+    "kwh": 64,
+    "obc": 7.2,
+    "dc": 77,
+    "dcMin": 55,
+    "has": "CarPlay, adaptive cruise, blind-spot, lane keeping, emergency braking, heated seats."
+   },
+   {
+    "years": "2019–2022",
+    "trim": "EX Premium",
+    "drive": "fwd",
+    "range": "239",
+    "kwh": 64,
+    "obc": 7.2,
+    "dc": 77,
+    "dcMin": 55,
+    "has": "Adds bigger navigation screen, sunroof, ventilated seats, Harman Kardon, heated steering wheel."
+   },
+   {
+    "years": "2023+",
+    "trim": "Wind",
+    "drive": "fwd",
+    "range": "253",
+    "kwh": 65,
+    "obc": 11,
+    "dc": 85,
+    "dcMin": 45,
+    "has": "New design. CarPlay, adaptive cruise, blind-spot, heated seats."
+   },
+   {
+    "years": "2023+",
+    "trim": "Wave",
+    "drive": "fwd",
+    "range": "253",
+    "kwh": 65,
+    "obc": 11,
+    "dc": 85,
+    "dcMin": 45,
+    "has": "Adds bigger screens, highway driving assist, ventilated seats, power liftgate."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest transfers). Battery 10 yr / 100k mi for the first owner; sources disagree on what later owners get — ask Kia with the VIN."
+  },
+  "pros": [
+   "Lots of safety tech standard",
+   "Roomy for its size",
+   "Efficient",
+   "Liquid-cooled battery"
+  ],
+  "cons": [
+   "Slow-ish fast charging (about 45–55 min for 10→80%)",
+   "Front tires spin easily"
+  ],
+  "check": [
+   "Ask Kia what battery warranty is left for you as a second owner"
+  ]
+ },
+ {
+  "make": "Volkswagen",
+  "model": "ID.4",
+  "match": [
+   [
+    "Volkswagen",
+    "ID.4"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Roomy, comfortable SUV with lots of standard safety tech. Clunky software.",
+  "trims": [
+   {
+    "years": "2021",
+    "trim": "1st Edition / Pro / Pro S",
+    "drive": "rwd",
+    "range": "250–260",
+    "kwh": 77,
+    "obc": 11,
+    "dc": 125,
+    "dcMin": 38,
+    "has": "Every ID.4: wireless CarPlay, adaptive cruise with lane centering, blind-spot, emergency braking, heated seats. 1st Edition and Pro S add panoramic roof and power liftgate."
+   },
+   {
+    "years": "2021–2023",
+    "trim": "AWD Pro / Pro S",
+    "drive": "awd",
+    "range": "240–255",
+    "kwh": 77,
+    "obc": 11,
+    "dc": 135,
+    "dcMin": 36,
+    "has": "Same, all-wheel drive."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Pro / Pro S",
+    "drive": "rwd",
+    "range": "263–275",
+    "kwh": 77,
+    "obc": 11,
+    "dc": 135,
+    "dcMin": 36,
+    "has": "Same equipment, more range."
+   },
+   {
+    "years": "2023",
+    "trim": "Standard",
+    "drive": "rwd",
+    "range": "209",
+    "kwh": 58,
+    "obc": 11,
+    "dc": 140,
+    "dcMin": 36,
+    "has": "Smaller battery, fewer features."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Big back seat and cargo area",
+   "Smooth, quiet ride",
+   "Adaptive cruise and blind-spot standard",
+   "Good range on Pro"
+  ],
+  "cons": [
+   "Slow, touch-heavy screen and controls",
+   "Early-car software bugs and 12-volt battery failures",
+   "Only two window switches for four windows"
+  ],
+  "check": [
+   "Software updated to version 3 or newer",
+   "Recalls done (door handles, software)"
+  ]
+ },
+ {
+  "make": "Nissan",
+  "model": "Ariya",
+  "match": [
+   [
+    "Nissan",
+    "Ariya"
+   ],
+   [
+    "Nissan",
+    "ARIYA"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Quiet, lounge-like SUV. Not a Leaf: it uses the normal CCS fast-charge plug.",
+  "trims": [
+   {
+    "years": "2023–2024",
+    "trim": "Engage",
+    "drive": "fwd",
+    "range": "216",
+    "kwh": 63,
+    "obc": 7.2,
+    "dc": 130,
+    "dcMin": 35,
+    "has": "Wireless CarPlay, ProPilot adaptive cruise with lane centering, blind-spot, emergency braking, heated seats, dual 12-inch screens."
+   },
+   {
+    "years": "2023–2024",
+    "trim": "Venture+ / Evolve+",
+    "drive": "fwd",
+    "range": "289–304",
+    "kwh": 87,
+    "obc": 7.2,
+    "dc": 130,
+    "dcMin": 40,
+    "has": "Bigger battery. Evolve+ adds panoramic roof, power seats, Bose."
+   },
+   {
+    "years": "2023–2024",
+    "trim": "e-4ORCE (AWD)",
+    "drive": "awd",
+    "range": "205–272",
+    "kwh": 63,
+    "obc": 7.2,
+    "dc": 130,
+    "dcMin": 38,
+    "has": "All-wheel drive versions of the trims above."
+   }
+  ],
+  "cooling": "Liquid-cooled battery (unlike the Leaf).",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi; EV parts 5 yr / 60k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Very quiet, roomy, nice interior",
+   "Lots of safety tech standard",
+   "Huge depreciation makes it cheap used",
+   "Liquid-cooled, normal CCS port"
+  ],
+  "cons": [
+   "Engage only has 216 miles",
+   "Slow home charging (7.2 kW)",
+   "Nissan dealers vary a lot on EV service"
+  ],
+  "check": [
+   "Which battery it has: Engage = small battery"
+  ]
+ },
+ {
+  "make": "Hyundai",
+  "model": "Kona Electric",
+  "match": [
+   [
+    "Hyundai",
+    "Kona Electric"
+   ]
+  ],
+  "body": "Small SUV",
+  "summary": "258 miles in a small, cheap package.",
+  "trims": [
+   {
+    "years": "2019–2023",
+    "trim": "SEL",
+    "drive": "fwd",
+    "range": "258",
+    "kwh": 64,
+    "obc": 7.2,
+    "dc": 75,
+    "dcMin": 50,
+    "has": "CarPlay, blind-spot, rear cross-traffic, emergency braking, lane keeping, heated seats."
+   },
+   {
+    "years": "2019–2023",
+    "trim": "Limited",
+    "drive": "fwd",
+    "range": "258",
+    "kwh": 64,
+    "obc": 7.2,
+    "dc": 75,
+    "dcMin": 50,
+    "has": "Adds leather, sunroof. Adaptive cruise on 2022–23 Limited."
+   },
+   {
+    "years": "2019–2021",
+    "trim": "Ultimate",
+    "drive": "fwd",
+    "range": "258",
+    "kwh": 64,
+    "obc": 7.2,
+    "dc": 75,
+    "dcMin": 50,
+    "has": "Adds adaptive cruise, navigation, head-up display, ventilated seats."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest transfers). Battery 10 yr / 100k mi; reported to transfer, but confirm with Hyundai by VIN."
+  },
+  "pros": [
+   "Lots of range for the price",
+   "Efficient",
+   "Blind-spot standard"
+  ],
+  "cons": [
+   "Small back seat and trunk",
+   "Slow-ish fast charging",
+   "No adaptive cruise on most SEL cars"
+  ],
+  "check": [
+   "2019–2020: battery-fire recall; confirm the battery was replaced"
+  ]
+ },
+ {
+  "make": "Polestar",
+  "model": "2",
+  "match": [
+   [
+    "Polestar",
+    "2"
+   ]
+  ],
+  "body": "Sporty sedan/hatchback",
+  "summary": "Well built and fun. Google Maps built in. Tight back seat.",
+  "trims": [
+   {
+    "years": "2021",
+    "trim": "Launch Edition",
+    "drive": "awd",
+    "range": "233",
+    "kwh": 75,
+    "obc": 11,
+    "dc": 150,
+    "dcMin": 35,
+    "has": "Dual motor, adaptive cruise (Pilot Pack), blind-spot, 360 camera, panoramic roof, Harman Kardon."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Long Range Dual Motor",
+    "drive": "awd",
+    "range": "249–260",
+    "kwh": 75,
+    "obc": 11,
+    "dc": 155,
+    "dcMin": 33,
+    "has": "Same. Pilot Pack (adaptive cruise) was an option."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Long Range Single Motor",
+    "drive": "fwd",
+    "range": "270",
+    "kwh": 75,
+    "obc": 11,
+    "dc": 130,
+    "dcMin": 35,
+    "has": "Single motor, more range. Pilot Pack optional."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi (70% capacity); transfers."
+  },
+  "pros": [
+   "Great build quality and handling",
+   "Google Maps and Assistant built in",
+   "Big depreciation"
+  ],
+  "cons": [
+   "Tight back seat, low roof",
+   "Firm ride",
+   "Small service network (Volvo dealers do it)",
+   "Polestar company finances are shaky"
+  ],
+  "check": [
+   "Apple CarPlay came in a 2022 software update; confirm it's installed",
+   "Whether it has the Pilot Pack (adaptive cruise)",
+   "2021: recall for loss of power (inverter software)"
+  ]
+ },
+ {
+  "make": "Audi",
+  "model": "e-tron",
+  "match": [
+   [
+    "Audi",
+    "e-tron"
+   ]
+  ],
+  "body": "Midsize luxury SUV",
+  "summary": "Very quiet, comfortable luxury SUV. Short range for its size.",
+  "trims": [
+   {
+    "years": "2019",
+    "trim": "Premium Plus / Prestige",
+    "drive": "awd",
+    "range": "204",
+    "kwh": 84,
+    "obc": 9.6,
+    "dc": 150,
+    "dcMin": 30,
+    "has": "CarPlay, adaptive cruise, blind-spot, 360 camera, heated/ventilated seats. Prestige adds head-up display, Bang & Olufsen."
+   },
+   {
+    "years": "2021–2023",
+    "trim": "Premium / Premium Plus / Prestige",
+    "drive": "awd",
+    "range": "222",
+    "kwh": 87,
+    "obc": 11,
+    "dc": 150,
+    "dcMin": 30,
+    "has": "Same, a bit more range."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Extremely quiet and smooth",
+   "High-quality interior",
+   "All-wheel drive",
+   "Fast-charges well"
+  ],
+  "cons": [
+   "Only 204–222 miles from a big battery",
+   "Expensive repairs and tires",
+   "Heavy"
+  ],
+  "check": [
+   "2019: battery recall (moisture seal); confirm it was done"
+  ]
+ },
+ {
+  "make": "Jaguar",
+  "model": "I-PACE",
+  "match": [
+   [
+    "Jaguar",
+    "I-PACE"
+   ]
+  ],
+  "body": "Midsize luxury SUV",
+  "summary": "Fast and fun, but a risky brand to own used.",
+  "trims": [
+   {
+    "years": "2019–2020",
+    "trim": "S / SE / HSE",
+    "drive": "awd",
+    "range": "234",
+    "kwh": 85,
+    "obc": 7,
+    "dc": 100,
+    "dcMin": 45,
+    "has": "Leather, navigation. Adaptive cruise was optional on S and SE, standard on HSE. CarPlay from 2020."
+   },
+   {
+    "years": "2021–2024",
+    "trim": "S / SE / HSE",
+    "drive": "awd",
+    "range": "246",
+    "kwh": 85,
+    "obc": 11,
+    "dc": 100,
+    "dcMin": 45,
+    "has": "New screen with wireless CarPlay, faster home charging."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi. Battery 8 yr / 100k mi (70% capacity); transfers."
+  },
+  "pros": [
+   "Very quick, great handling",
+   "Cheap for what it is"
+  ],
+  "cons": [
+   "Poor reliability record",
+   "Battery-fire recall (some cars limited to 75–80% charge)",
+   "Jaguar paused selling new cars, so dealers and parts are thinning out",
+   "Slow fast charging, not efficient"
+  ],
+  "check": [
+   "Battery recall status, and whether a charge limit is in place"
+  ]
+ },
+ {
+  "make": "Kia",
+  "model": "EV6",
+  "match": [
+   [
+    "Kia",
+    "EV6"
+   ]
+  ],
+  "body": "Sporty crossover",
+  "summary": "Super-fast charging, sporty. Light trim has less range.",
+  "trims": [
+   {
+    "years": "2022–2023",
+    "trim": "Light",
+    "drive": "rwd",
+    "range": "232",
+    "kwh": 58,
+    "obc": 10.9,
+    "dc": 180,
+    "dcMin": 18,
+    "has": "CarPlay, highway driving assist (adaptive cruise + lane centering), blind-spot, heated seats. Can power appliances (V2L)."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Wind",
+    "drive": "rwd / awd",
+    "range": "252–310",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Bigger battery. Adds power liftgate, heated steering wheel, wireless phone charger."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "GT-Line",
+    "drive": "rwd / awd",
+    "range": "252–310",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Adds sunroof, sporty styling, more driver-assist."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest transfers). Battery 10 yr / 100k mi for the first owner; ask Kia what later owners get."
+  },
+  "pros": [
+   "10→80% in about 18 minutes",
+   "Can run appliances off the car (V2L)",
+   "Lots of safety tech standard"
+  ],
+  "cons": [
+   "Charging-unit (ICCU) recall: can stop charging the 12-volt battery",
+   "Firm ride",
+   "Light trim's 232 miles"
+  ],
+  "check": [
+   "ICCU recall done"
+  ]
+ },
+ {
+  "make": "Subaru",
+  "model": "Solterra",
+  "match": [
+   [
+    "Subaru",
+    "Solterra"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "AWD standard. Built by Toyota (twin of the bZ4X). Slow charging.",
+  "trims": [
+   {
+    "years": "2023",
+    "trim": "Premium",
+    "drive": "awd",
+    "range": "228",
+    "kwh": 71,
+    "obc": 6.6,
+    "dc": 100,
+    "dcMin": 56,
+    "has": "Wireless CarPlay, adaptive cruise, lane centering, blind-spot, heated seats."
+   },
+   {
+    "years": "2023",
+    "trim": "Limited / Touring",
+    "drive": "awd",
+    "range": "222",
+    "kwh": 71,
+    "obc": 6.6,
+    "dc": 100,
+    "dcMin": 56,
+    "has": "Adds bigger screen, power liftgate, heated rear seats; Touring adds 360 camera, Harman Kardon."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi; EV parts 5 yr / 60k mi. Battery 8 yr / 100k mi (70% capacity); transfers."
+  },
+  "pros": [
+   "All-wheel drive standard",
+   "Good ground clearance",
+   "Toyota/Subaru reliability"
+  ],
+  "cons": [
+   "Slow fast charging (about an hour 10→80%)",
+   "Slow home charging (6.6 kW)",
+   "Only 222–228 miles"
+  ],
+  "check": [
+   "Wheel hub bolt recall (2023) done"
+  ]
+ },
+ {
+  "make": "Toyota",
+  "model": "bZ4X",
+  "match": [
+   [
+    "Toyota",
+    "bZ4X"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Toyota reliability. FWD has more range and faster charging than AWD.",
+  "trims": [
+   {
+    "years": "2023",
+    "trim": "XLE (FWD)",
+    "drive": "fwd",
+    "range": "252",
+    "kwh": 71,
+    "obc": 6.6,
+    "dc": 150,
+    "dcMin": 35,
+    "has": "Wireless CarPlay, adaptive cruise, lane centering, blind-spot, heated seats."
+   },
+   {
+    "years": "2023",
+    "trim": "XLE (AWD)",
+    "drive": "awd",
+    "range": "228",
+    "kwh": 71,
+    "obc": 6.6,
+    "dc": 100,
+    "dcMin": 56,
+    "has": "Same, all-wheel drive, slower fast charging."
+   },
+   {
+    "years": "2023",
+    "trim": "Limited",
+    "drive": "fwd / awd",
+    "range": "222–242",
+    "kwh": 71,
+    "obc": 6.6,
+    "dc": 100,
+    "dcMin": 50,
+    "has": "Adds bigger screen, 360 camera, power liftgate, ventilated seats, JBL."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi; EV parts 5 yr / 60k mi. Battery 8 yr / 100k mi (70% capacity)."
+  },
+  "pros": [
+   "Toyota reliability",
+   "Smooth, comfortable ride",
+   "Lots of safety tech"
+  ],
+  "cons": [
+   "Slow home charging (6.6 kW)",
+   "AWD fast-charges slowly",
+   "Modest range"
+  ],
+  "check": [
+   "Wheel hub bolt recall (2023) done",
+   "FWD or AWD (the one on the list is AWD)"
+  ]
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Equinox EV",
+  "match": [
+   [
+    "Chevrolet",
+    "Equinox EV"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Most range for the money (319 mi). No Apple CarPlay.",
+  "trims": [
+   {
+    "years": "2024–2025",
+    "trim": "LT (1LT / 2LT)",
+    "drive": "fwd",
+    "range": "319",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "17.7-inch screen with Google Maps built in, emergency braking, lane keeping, blind-spot. Adaptive cruise on 2LT. NO Apple CarPlay or Android Auto."
+   },
+   {
+    "years": "2024–2025",
+    "trim": "3LT / RS",
+    "drive": "fwd / awd",
+    "range": "285–319",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "Adds power liftgate, heated rear seats, 360 camera; Super Cruise hands-free optional."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi (likely still active on some). Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "319 miles, the most here",
+   "Roomy",
+   "Newest cars on the list, so warranty left",
+   "Google Maps built in"
+  ],
+  "cons": [
+   "No Apple CarPlay (GM's choice)",
+   "Early 2024 software bugs",
+   "Fast charging is OK, not great"
+  ],
+  "check": [
+   "Software updates done",
+   "Whether it has adaptive cruise (2LT and up)"
+  ]
+ },
+ {
+  "make": "Tesla",
+  "model": "Model 3",
+  "match": [
+   [
+    "Tesla",
+    "Model 3"
+   ]
+  ],
+  "body": "Sedan",
+  "summary": "Best charging network, efficient, quick. No CarPlay.",
+  "trims": [
+   {
+    "years": "2017–2020",
+    "trim": "Long Range",
+    "drive": "rwd / awd",
+    "range": "310–322",
+    "kwh": 75,
+    "obc": 11.5,
+    "dc": 250,
+    "dcMin": 27,
+    "has": "Autopilot (adaptive cruise + lane centering), emergency braking, premium audio, heated seats front and back."
+   },
+   {
+    "years": "2019–2020",
+    "trim": "Standard Range Plus",
+    "drive": "rwd",
+    "range": "240–250",
+    "kwh": 50,
+    "obc": 7.6,
+    "dc": 170,
+    "dcMin": 30,
+    "has": "Autopilot, heated front seats, cloth/partial premium interior."
+   },
+   {
+    "years": "2021–2023",
+    "trim": "SR+ / RWD",
+    "drive": "rwd",
+    "range": "263–272",
+    "kwh": 54,
+    "obc": 7.6,
+    "dc": 170,
+    "dcMin": 30,
+    "has": "Adds heat pump, power trunk, quieter double-pane glass."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi (Standard Range) or 8 yr / 120k mi (Long Range), 70% capacity; transfers."
+  },
+  "pros": [
+   "Uses Tesla Superchargers natively",
+   "Very efficient and quick",
+   "Software updates keep adding features"
+  ],
+  "cons": [
+   "No CarPlay; almost everything is on the touchscreen",
+   "Firm, noisy ride on early cars",
+   "Pricey insurance and body repairs",
+   "Early build quality was uneven"
+  ],
+  "check": [
+   "Range shown at 100% charge vs. new",
+   "Paid add-ons (Full Self-Driving etc.) may not be on this car",
+   "Suspension creaks on 2017–20 cars"
+  ]
+ },
+ {
+  "make": "Hyundai",
+  "model": "IONIQ 5",
+  "match": [
+   [
+    "Hyundai",
+    "IONIQ 5"
+   ],
+   [
+    "Hyundai",
+    "Ioniq 5"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Ultra-fast charging, huge roomy interior.",
+  "trims": [
+   {
+    "years": "2022–2023",
+    "trim": "SE Standard Range",
+    "drive": "rwd",
+    "range": "220",
+    "kwh": 58,
+    "obc": 10.9,
+    "dc": 175,
+    "dcMin": 18,
+    "has": "CarPlay, highway driving assist, blind-spot, heated seats, can power appliances (V2L)."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "SE / SEL",
+    "drive": "rwd",
+    "range": "303",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Bigger battery. SEL adds power liftgate, heated steering wheel, wireless phone charger."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "Limited",
+    "drive": "rwd / awd",
+    "range": "256–303",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Adds 360 camera, head-up display, sunroof, ventilated seats, Bose."
+   },
+   {
+    "years": "2022–2023",
+    "trim": "AWD trims",
+    "drive": "awd",
+    "range": "256–266",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "All-wheel drive."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest transfers). Battery 10 yr / 100k mi; reported to transfer, but confirm with Hyundai by VIN."
+  },
+  "pros": [
+   "10→80% in about 18 minutes",
+   "Huge, flat-floored interior",
+   "Up to 303 miles",
+   "Can power appliances (V2L)"
+  ],
+  "cons": [
+   "Charging-unit (ICCU) recall",
+   "No rear wiper on 2022–24"
+  ],
+  "check": [
+   "ICCU recall done",
+   "Which battery (SE Standard Range = 220 mi)"
+  ]
+ },
+ {
+  "make": "Volvo",
+  "model": "XC40 Recharge",
+  "match": [
+   [
+    "Volvo",
+    "XC40 Recharge"
+   ]
+  ],
+  "body": "Small luxury SUV",
+  "summary": "Quick, safe, compact. Short range for the price.",
+  "trims": [
+   {
+    "years": "2021–2023",
+    "trim": "Twin (Core / Plus / Ultimate)",
+    "drive": "awd",
+    "range": "208–223",
+    "kwh": 75,
+    "obc": 11,
+    "dc": 150,
+    "dcMin": 35,
+    "has": "Google built in, Pilot Assist (adaptive cruise + lane), blind-spot, power liftgate, heated seats. Ultimate adds 360 camera, Harman Kardon."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Very quick (402 hp)",
+   "Volvo safety",
+   "Nice, compact"
+  ],
+  "cons": [
+   "Only 208–223 miles",
+   "Not efficient",
+   "Google-only screen at first"
+  ],
+  "check": [
+   "Apple CarPlay was added by a software update; confirm it's on the car"
+  ]
+ },
+ {
+  "make": "Volvo",
+  "model": "C40 Recharge",
+  "match": [
+   [
+    "Volvo",
+    "C40 Recharge"
+   ]
+  ],
+  "body": "Small luxury SUV, coupe roof",
+  "summary": "XC40 Recharge with a sloped roof.",
+  "trims": [
+   {
+    "years": "2022–2023",
+    "trim": "Twin (Core / Plus / Ultimate)",
+    "drive": "awd",
+    "range": "226",
+    "kwh": 75,
+    "obc": 11,
+    "dc": 150,
+    "dcMin": 35,
+    "has": "Same as XC40 Recharge: Google built in, Pilot Assist, blind-spot, heated seats, panoramic roof."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Quick",
+   "Volvo safety",
+   "Stylish"
+  ],
+  "cons": [
+   "226 miles",
+   "Less rear headroom and cargo than XC40"
+  ],
+  "check": [
+   "Confirm Apple CarPlay is installed"
+  ]
+ },
+ {
+  "make": "Hyundai",
+  "model": "IONIQ 6",
+  "match": [
+   [
+    "Hyundai",
+    "IONIQ 6"
+   ],
+   [
+    "Hyundai",
+    "Ioniq 6"
+   ]
+  ],
+  "body": "Sedan",
+  "summary": "Very efficient long-range sedan, ultra-fast charging.",
+  "trims": [
+   {
+    "years": "2023+",
+    "trim": "SE Standard Range",
+    "drive": "rwd",
+    "range": "240",
+    "kwh": 53,
+    "obc": 10.9,
+    "dc": 175,
+    "dcMin": 18,
+    "has": "CarPlay, highway driving assist, blind-spot, heated seats."
+   },
+   {
+    "years": "2023+",
+    "trim": "SE Long Range",
+    "drive": "rwd",
+    "range": "361",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Most range of any car here, smaller wheels."
+   },
+   {
+    "years": "2023+",
+    "trim": "SEL",
+    "drive": "rwd / awd",
+    "range": "270–305",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Adds heated steering wheel, wireless charger, power trunk."
+   },
+   {
+    "years": "2023+",
+    "trim": "Limited",
+    "drive": "rwd / awd",
+    "range": "270–305",
+    "kwh": 77,
+    "obc": 10.9,
+    "dc": 235,
+    "dcMin": 18,
+    "has": "Adds sunroof, Bose, 360 camera, ventilated seats."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 5,
+   "basicMi": 60000,
+   "battYrs": 10,
+   "battMi": 100000,
+   "text": "Basic 5 yr / 60k mi (the rest transfers). Battery 10 yr / 100k mi; reported to transfer, but confirm with Hyundai by VIN."
+  },
+  "pros": [
+   "305–361 miles",
+   "10→80% in about 18 minutes",
+   "Very efficient and quiet"
+  ],
+  "cons": [
+   "Low roof: less back-seat headroom",
+   "Small trunk opening",
+   "ICCU recall",
+   "Poor rear visibility"
+  ],
+  "check": [
+   "ICCU recall done"
+  ]
+ },
+ {
+  "make": "Audi",
+  "model": "Q4 e-tron",
+  "match": [
+   [
+    "Audi",
+    "Q4 e-tron"
+   ],
+   [
+    "Audi",
+    "Q4 Sportback e-tron"
+   ]
+  ],
+  "body": "Compact luxury SUV",
+  "summary": "ID.4 underneath, nicer Audi interior.",
+  "trims": [
+   {
+    "years": "2023+",
+    "trim": "40 (RWD)",
+    "drive": "rwd",
+    "range": "265",
+    "kwh": 77,
+    "obc": 11,
+    "dc": 135,
+    "dcMin": 36,
+    "has": "Wireless CarPlay, emergency braking. Premium Plus adds adaptive cruise, blind-spot, heated wheel."
+   },
+   {
+    "years": "2022+",
+    "trim": "50 quattro",
+    "drive": "awd",
+    "range": "236–241",
+    "kwh": 77,
+    "obc": 11,
+    "dc": 150,
+    "dcMin": 36,
+    "has": "All-wheel drive, quicker."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 4,
+   "basicMi": 50000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 4 yr / 50k mi (likely still active on some). Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Nice interior, quiet",
+   "Good range on the 40"
+  ],
+  "cons": [
+   "Audi repair prices",
+   "Touch-sensitive steering wheel buttons"
+  ],
+  "check": [
+   "Which trim: adaptive cruise is Premium Plus and up"
+  ]
+ },
+ {
+  "make": "Chevrolet",
+  "model": "Blazer EV",
+  "match": [
+   [
+    "Chevrolet",
+    "Blazer EV"
+   ]
+  ],
+  "body": "Midsize SUV",
+  "summary": "Roomy, nice to drive. No CarPlay; buggy at launch.",
+  "trims": [
+   {
+    "years": "2024",
+    "trim": "LT / 2LT",
+    "drive": "awd",
+    "range": "279",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "17.7-inch screen with Google built in, blind-spot, emergency braking, adaptive cruise, heated seats. NO Apple CarPlay."
+   },
+   {
+    "years": "2024",
+    "trim": "RS",
+    "drive": "rwd / awd",
+    "range": "279–324",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "Sportier, more features."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi (likely still active). Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Roomy, comfortable",
+   "Low miles at this price",
+   "Warranty left"
+  ],
+  "cons": [
+   "No Apple CarPlay",
+   "Launch software problems (GM paused sales in late 2023)"
+  ],
+  "check": [
+   "All software updates done"
+  ]
+ },
+ {
+  "make": "Honda",
+  "model": "Prologue",
+  "match": [
+   [
+    "Honda",
+    "Prologue"
+   ]
+  ],
+  "body": "Midsize SUV",
+  "summary": "GM's Ultium EV with Honda's interior, and it HAS CarPlay.",
+  "trims": [
+   {
+    "years": "2024",
+    "trim": "EX",
+    "drive": "fwd / awd",
+    "range": "281–296",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "Wireless CarPlay, adaptive cruise, lane keeping, blind-spot, heated seats."
+   },
+   {
+    "years": "2024",
+    "trim": "Touring",
+    "drive": "fwd / awd",
+    "range": "281–296",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "Adds leather, Bose, power liftgate."
+   },
+   {
+    "years": "2024",
+    "trim": "Elite",
+    "drive": "awd",
+    "range": "273",
+    "kwh": 85,
+    "obc": 11.5,
+    "dc": 150,
+    "dcMin": 40,
+    "has": "Adds panoramic roof, head-up display, ventilated seats."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi (likely still active). Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Equinox/Blazer-class range WITH wireless CarPlay",
+   "Roomy",
+   "Newest cars on the list"
+  ],
+  "cons": [
+   "Fast charging is OK, not great",
+   "Honda dealers are new to EVs"
+  ],
+  "check": []
+ },
+ {
+  "make": "Ford",
+  "model": "Mustang MACH-E",
+  "match": [
+   [
+    "Ford",
+    "Mustang MACH-E"
+   ],
+   [
+    "Ford",
+    "Mustang Mach-E"
+   ]
+  ],
+  "body": "Compact SUV",
+  "summary": "Fun to drive, Ford dealers everywhere. Base car has modest range.",
+  "trims": [
+   {
+    "years": "2021–2023",
+    "trim": "Select (Standard Range)",
+    "drive": "rwd / awd",
+    "range": "211–247",
+    "kwh": 68,
+    "obc": 10.5,
+    "dc": 115,
+    "dcMin": 45,
+    "has": "15.5-inch screen, wireless CarPlay, adaptive cruise with lane centering, blind-spot, emergency braking."
+   },
+   {
+    "years": "2021–2023",
+    "trim": "Premium / California Route 1",
+    "drive": "rwd / awd",
+    "range": "270–314",
+    "kwh": 88,
+    "obc": 10.5,
+    "dc": 150,
+    "dcMin": 45,
+    "has": "Bigger battery available. Adds B&O audio, 360 camera, power liftgate, BlueCruise hands-free (optional or paid)."
+   }
+  ],
+  "cooling": "Liquid-cooled battery.",
+  "warranty": {
+   "basicYrs": 3,
+   "basicMi": 36000,
+   "battYrs": 8,
+   "battMi": 100000,
+   "text": "Basic 3 yr / 36k mi; EV parts 5 yr / 60k mi. Battery 8 yr / 100k mi; transfers."
+  },
+  "pros": [
+   "Fun to drive",
+   "Wireless CarPlay",
+   "Adaptive cruise standard"
+  ],
+  "cons": [
+   "Select has only 211–247 miles",
+   "2021–22 recall: power can cut out (battery junction box)",
+   "12-volt battery failures"
+  ],
+  "check": [
+   "High-voltage junction box recall done"
+  ]
+ }
+]

@@ -3,6 +3,7 @@
 Static used-EV tracker (switched from compact SUVs 2026-12-20; no build step), published by GitHub Pages at
 https://kkorbin.github.io/CarTracker/ — always give the user that link after changing listings.
 
+- `data/models.json` model guide (models.html): years/trims, battery, charging, warranty, pros/cons — add an entry when a new model joins the list
 - `data/listings.json` listings · `data/meta.json` last-check status · `assets/criteria.js` scoring, Arizona tax and fees · `CRITERIA.md` buying criteria and budget
 - **Checks:** run `/check-cars`. It works in its own clean subagent, so it never carries this conversation.
 - **Python:** `py -3 <script>` runs natively on Windows. Node and Linux-only tools (LibreOffice) are in WSL.

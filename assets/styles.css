@@ -447,3 +447,21 @@ ul.guide strong { color: var(--ink); }
 
 /* Private seller: no Arizona sales tax and no doc fee, but no implied warranty. */
 .badge-private { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+/* ---------- model guide ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
+.chips .chip { text-decoration: none; color: var(--ink); }
+.model h3 { font-size: 14px; margin: 16px 0 6px; }
+.model .muted, .muted { color: var(--muted); font-size: 13px; }
+.model .good { color: var(--good); }
+.model .bad, .facts .bad { color: var(--poor); }
+.onlist ul { margin: 6px 0 0; padding-left: 18px; }
+.onlist li { margin-bottom: 6px; }
+.trim { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 8px 0; }
+.trim-head { margin-bottom: 6px; }
+.facts { display: flex; flex-direction: column; gap: 2px; font-size: 13px; margin-bottom: 6px; }
+.facts b { display: inline-block; min-width: 70px; }
+.has { font-size: 14px; }
+.procon { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.procon ul, .model .checks-list { margin: 0; padding-left: 18px; }
+@media (max-width: 600px) { .procon { grid-template-columns: 1fr; } }
